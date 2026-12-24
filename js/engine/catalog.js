@@ -46,6 +46,11 @@ export function buildIndex(catalog, curricula) {
     grades, subjects, terms, entries, units, errors,
     entriesFor: (gradeId) => entries.filter((e) => e.gradeId === gradeId),
     entry: (gradeId, subjectId) => entries.find((e) => e.gradeId === gradeId && e.subjectId === subjectId),
+    /** 学年（と科目）の整備状況：単元の数と、そのうち問題がある単元の数 */
+    coverage: (gradeId, subjectId = null) => {
+      const list = [...units.values()].filter((i) => i.gradeId === gradeId && (!subjectId || i.subjectId === subjectId));
+      return { total: list.length, ready: list.filter((i) => i.unit.pack).length };
+    },
   };
 }
 

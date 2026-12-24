@@ -139,7 +139,9 @@ export function examView(ctx) {
     return h('div', { class: 'exam-grade', hidden: g.id !== gradeId }, body);
   });
 
-  const tabs = index.grades.map((g) => h('button', { type: 'button', class: 'tab' + (g.id === gradeId ? ' is-on' : '') }, g.title));
+  const tabs = index.grades.map((g) => h('button', {
+    type: 'button', class: 'tab' + (g.id === gradeId ? ' is-on' : '') + (index.coverage(g.id).ready ? '' : ' tab--soon'),
+  }, g.title, !index.coverage(g.id).ready && h('small', null, '準備中')));
   tabs.forEach((tab, i) => tab.addEventListener('click', () => {
     gradeId = index.grades[i].id;
     tabs.forEach((t, j) => t.classList.toggle('is-on', j === i));

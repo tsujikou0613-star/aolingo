@@ -52,7 +52,7 @@ export async function mapView(ctx) {
         h('h2', { class: 'field__title' }, h('span', { 'aria-hidden': 'true' }, field.icon || '📖'), field.title),
         h('div', { class: 'units' }, cards));
     }))).filter(Boolean)
-    : [emptyNote('📭', 'この学年のコンテンツは準備中です。')];
+    : [emptyNote('📭', 'この学年の問題は準備中です。')];
   if (entry && !fieldSections.length) {
     fieldSections = [emptyNote('🔍', filter === EXAM ? 'この学年・科目には、テスト範囲の単元がありません。' : 'この条件に合う単元はありません。')];
   }
@@ -61,9 +61,9 @@ export async function mapView(ctx) {
     pageHeader('学習マップ', '好きな単元から自由に始められます。学期やテスト範囲でしぼりこめます'),
     h('div', { class: 'tabs', role: 'group', 'aria-label': index.labels.grade || '学年' }, index.grades.map((g) =>
       h('button', {
-        type: 'button', class: 'tab' + (g.id === gradeId ? ' is-on' : ''),
+        type: 'button', class: 'tab' + (g.id === gradeId ? ' is-on' : '') + (index.coverage(g.id).ready ? '' : ' tab--soon'),
         onclick: () => pick({ lastGradeId: g.id }),
-      }, g.title))),
+      }, g.title, !index.coverage(g.id).ready && h('small', null, '準備中')))),
     entries.length > 0 && h('div', { class: 'tabs tabs--sub', role: 'group', 'aria-label': index.labels.subject || '科目' }, entries.map((e) => {
       const s = index.subjects.get(e.subjectId) || { title: e.subjectId };
       return h('button', {
@@ -77,6 +77,15 @@ export async function mapView(ctx) {
         type: 'button', class: 'chip' + (id === filter ? ' is-on' : ''), 'aria-pressed': String(id === filter),
         onclick: () => pick({ lastTermId: id }),
       }, label))),
+    (() => {
+      // 問題がまだない（または一部だけの）学年・科目は、未完成であることをはっきり示す
+      const c = index.coverage(gradeId, subjectId);
+      if (!c.total || c.ready === c.total) return null;
+      return h('p', { class: 'soon-note' }, h('span', { 'aria-hidden': 'true' }, '🛠️'),
+        c.ready === 0
+          ? 'この学年の問題は準備中です。単元の一覧だけ先に見られます。'
+          : `この学年は、${c.total}単元のうち${c.ready}単元に問題があります。のこりは準備中です。`);
+    })(),
     fieldSections,
     examIds.size === 0 && h('a', { class: 'link map__examlink', href: '#/exam' }, '🎯 テスト範囲を決めると、ここで絞り込めます'));
 }

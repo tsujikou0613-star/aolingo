@@ -503,3 +503,10 @@ body.is-fullscreen .view { padding-bottom: 0; }
 .welcome__skip { border-color: transparent; background: transparent; color: var(--muted); }
 .hero__me { margin-left: 10px; padding: 2px 10px; border-radius: 999px; background: rgba(255, 255, 255, .22); color: #fff; font-size: .78rem; font-weight: 800; text-decoration: none; vertical-align: 2px; }
 .btn--small { min-height: 38px; padding: 4px 14px; font-size: .88rem; }
+
+/* ---------- 問題作成中の表示 ---------- */
+.tab small { display: block; font-size: .62rem; font-weight: 800; line-height: 1.1; }
+.tab--soon { border-style: dashed; padding-top: 3px; padding-bottom: 3px; }
+.tab--soon:not(.is-on) { background: #f6f8fc; color: #8b97a8; }
+.soon-note { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; border-radius: 14px; border: 2px dashed #e3c88a; background: #fff8e6; color: #7a5200; font-weight: 700; font-size: .88rem; }
+.unit--soon .pill:not(.pill--term) { background: #fff0cf; color: #7a5200; }

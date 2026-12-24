@@ -16,7 +16,9 @@ export function welcomeView(ctx) {
   const startBtn = h('button', { type: 'button', class: 'btn btn--primary btn--xl btn--block' }, first ? 'はじめる' : 'これで決定');
   const gradeBtns = index.grades.map((g) => h('button', {
     type: 'button', class: 'pick', disabled: !playable(g.id),
-  }, h('b', null, g.title), !playable(g.id) && h('small', null, '準備中')));
+  }, h('b', null, g.title),
+    !playable(g.id) ? h('small', null, '準備中')
+      : index.coverage(g.id).ready < index.coverage(g.id).total && h('small', null, '一部のみ')));
   const termBtns = index.terms.map((t) => h('button', { type: 'button', class: 'pick' }, h('b', null, t.title)));
 
   const update = () => {
