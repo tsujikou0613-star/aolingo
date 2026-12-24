@@ -54,7 +54,7 @@ export function welcomeView(ctx) {
   update();
   return h('div', { class: 'page welcome' },
     h('header', { class: 'welcome__head' },
-      h('div', { class: 'boot__logo', 'aria-hidden': 'true' }, 'A'),
+      h('img', { class: 'boot__logo', src: 'icons/icon.svg', alt: '' }),
       h('h1', null, first ? 'Aolingo へようこそ！' : '学年と学期'),
       h('p', { class: 'muted' }, first
         ? 'あなたに合った単元から始められるように、2つだけ教えてください。'

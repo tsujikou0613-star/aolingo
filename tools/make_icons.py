@@ -4,10 +4,20 @@ import zlib
 from pathlib import Path
 
 BLUE, WHITE, YELLOW = (29, 111, 242), (255, 255, 255), (255, 184, 31)
-# 512px基準の「A」の線（icons/icon.svg と同じ形）
-SEGMENTS = [((256, 132), (152, 372)), ((256, 132), (360, 372)), ((196, 296), (316, 296))]
-STROKE = 26
-DOT = ((388, 128), 30)
+# 512px基準の「にっこり ao」（icons/icon.svg と同じ形）: a＝輪＋縦棒、o＝輪、下に笑った口
+STROKE = 20
+RINGS = [((165, 222), 58), ((347, 222), 58)]
+STEM = ((243, 164), (243, 280))
+SMILE_Q = ((170, 356), (256, 426), (342, 356))  # 2次ベジェ曲線
+
+
+def _smile_points(n=24):
+    (x0, y0), (x1, y1), (x2, y2) = SMILE_Q
+    return [((1 - t) ** 2 * x0 + 2 * (1 - t) * t * x1 + t * t * x2,
+             (1 - t) ** 2 * y0 + 2 * (1 - t) * t * y1 + t * t * y2) for t in (i / n for i in range(n + 1))]
+
+
+SMILE = list(zip(_smile_points(), _smile_points()[1:]))
 
 
 def seg_dist(px, py, a, b):
@@ -32,9 +42,11 @@ def sample(x, y, maskable):
         if not in_round_rect(x, y, 112):
             return None
         gx, gy = x, y
-    if (gx - DOT[0][0]) ** 2 + (gy - DOT[0][1]) ** 2 <= DOT[1] ** 2:
+    if any(seg_dist(gx, gy, a, b) <= STROKE for a, b in SMILE):
         return YELLOW
-    if any(seg_dist(gx, gy, a, b) <= STROKE for a, b in SEGMENTS):
+    if any(abs(((gx - cx) ** 2 + (gy - cy) ** 2) ** 0.5 - r) <= STROKE for (cx, cy), r in RINGS):
+        return WHITE
+    if seg_dist(gx, gy, *STEM) <= STROKE:
         return WHITE
     return BLUE
 

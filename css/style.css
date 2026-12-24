@@ -146,7 +146,7 @@ body.is-fullscreen .view { padding-bottom: 0; }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
 .boot { min-height: 80dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--muted); }
-.boot__logo { width: 84px; height: 84px; border-radius: 24px; background: var(--blue); color: #fff; font-size: 3rem; font-weight: 900; display: grid; place-items: center; }
+.boot__logo { width: 84px; height: 84px; display: block; }
 .noscript { padding: 24px; text-align: center; }
 
 /* ---------- ホーム ---------- */
