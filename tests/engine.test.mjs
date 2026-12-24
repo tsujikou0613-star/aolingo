@@ -243,3 +243,39 @@ test('テスト範囲: 設定の保存形式（不正な値は捨てる）', () 
   assert.equal(s.lastTermId, 'term3');
   assert.equal(normSettings({ exam: { date: '2027-02-20', unitIds: ['u1'] } }).exam.date, '2027-02-20');
 });
+
+// ---------- 学年・学期と「学習スタート」 ----------
+import { termForMonth, startCandidates, pickStartUnit } from '../js/engine/exam.js';
+
+test('学習スタート: 月から学期を決める（学期の区切りはデータで決まる）', () => {
+  const terms = [{ id: 'a', months: [4, 5] }, { id: 'b', months: [1] }, { id: 'c' }];
+  assert.equal(termForMonth(terms, 5), 'a');
+  assert.equal(termForMonth(terms, 1), 'b');
+  assert.equal(termForMonth(terms, 9), null);
+});
+
+test('学習スタート: 候補はえらんだ学年・学期の単元。なければその学年の全単元', () => {
+  const idx = examIndex();
+  assert.deepEqual(startCandidates(idx, 'g1', 'a'), ['u1', 'u2']);
+  assert.deepEqual(startCandidates(idx, 'g2', 'b'), ['u5'], 'その学期に単元がなければ学年全体');
+  assert.deepEqual(startCandidates(idx, null, 'a'), []);
+});
+
+test('学習スタート: 途中の単元を続け、終わったら次のまだの単元へ', () => {
+  const stats = new Map([['u1', { total: 10, cleared: 10 }], ['u2', { total: 10, cleared: 3 }], ['u9', { total: 5, cleared: 1 }]]);
+  const candidates = ['u1', 'u2'];
+  assert.equal(pickStartUnit({ recentId: null, candidates, stats }), 'u2', '初めての人は、まだの最初の単元');
+  assert.equal(pickStartUnit({ recentId: 'u9', candidates, stats }), 'u9', '途中の単元があれば続ける');
+  assert.equal(pickStartUnit({ recentId: 'u1', candidates, stats }), 'u2', '最近の単元が終わっていれば次へ');
+  stats.get('u2').cleared = 10;
+  assert.equal(pickStartUnit({ recentId: 'u1', candidates, stats }), 'u1');
+  assert.equal(pickStartUnit({ recentId: null, candidates: [], stats }), null);
+});
+
+test('学年・学期の設定: 既定は未設定で、初回の案内がまだの状態', () => {
+  const d = normSettings({});
+  assert.equal(d.gradeId, null);
+  assert.equal(d.onboarded, false);
+  const s = normSettings({ gradeId: 'jhs2', termId: 'term3', onboarded: true });
+  assert.deepEqual([s.gradeId, s.termId, s.onboarded], ['jhs2', 'term3', true]);
+});

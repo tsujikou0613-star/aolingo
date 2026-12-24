@@ -488,3 +488,18 @@ body.is-fullscreen .view { padding-bottom: 0; }
 .exam-bar { position: sticky; bottom: calc(var(--nav-h) + var(--safe-b) + 8px); display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 18px; background: #fff; border: 2px solid var(--line); box-shadow: 0 6px 20px rgba(18, 48, 95, .16); }
 .exam-bar p { text-align: center; font-weight: 700; margin: 0; }
 .exam-bar b { color: #5b3cc4; font-size: 1.2rem; }
+
+/* ---------- はじめに（学年・学期えらび） ---------- */
+.welcome { max-width: 520px; margin: 0 auto; padding-top: 28px; padding-bottom: 28px; }
+.welcome__head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
+.welcome__head h1 { font-size: 1.5rem; }
+.picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.pick { min-height: 64px; padding: 8px 4px; border-radius: 16px; border: 2px solid var(--line); border-bottom-width: 4px; background: #fff; color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 1rem; }
+.pick small { font-size: .7rem; color: var(--muted); font-weight: 700; }
+.pick.is-on { border-color: var(--blue-d); background: var(--blue); color: #fff; }
+.pick:disabled { background: #f6f8fc; color: #8b97a8; border-style: dashed; border-bottom-width: 2px; }
+.welcome__note { text-align: center; font-weight: 700; min-height: 1.5em; }
+.welcome__hint { font-size: .8rem; }
+.welcome__skip { border-color: transparent; background: transparent; color: var(--muted); }
+.hero__me { margin-left: 10px; padding: 2px 10px; border-radius: 999px; background: rgba(255, 255, 255, .22); color: #fff; font-size: .78rem; font-weight: 800; text-decoration: none; vertical-align: 2px; }
+.btn--small { min-height: 38px; padding: 4px 14px; font-size: .88rem; }

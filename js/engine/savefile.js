@@ -27,7 +27,8 @@ export function defaultProfile(now = Date.now()) {
 }
 
 export function defaultSettings() {
-  return { lessonSize: 5, dailyGoalXp: 50, lastGradeId: null, lastSubjectId: null, lastTermId: null, sound: true, effects: true, exam: null };
+  return { lessonSize: 5, dailyGoalXp: 50, lastGradeId: null, lastSubjectId: null, lastTermId: null, sound: true, effects: true, exam: null,
+    gradeId: null, termId: null, onboarded: false };
 }
 
 export function normalizeProfile(p) {
@@ -50,6 +51,8 @@ export function normalizeSettings(s) {
     lastGradeId: str(s.lastGradeId), lastSubjectId: str(s.lastSubjectId), lastTermId: str(s.lastTermId),
     sound: s.sound !== false, effects: s.effects !== false,
     exam: normalizeExam(s.exam),
+    // 利用者の学年と、いまの学期（「はじめに」でえらぶ）。onboarded は「はじめに」を済ませたか
+    gradeId: str(s.gradeId), termId: str(s.termId), onboarded: s.onboarded === true,
   };
 }
 

@@ -2,7 +2,7 @@
 // 方針は「ネットワーク優先、だめならキャッシュ」。オンラインなら常に最新版が使われる。
 // アプリ本体のファイル構成を変えたら CACHE の番号を上げる。
 // 問題ファイルや図はここに書かなくてよい（アプリが起動時に先読みし、自動でキャッシュされる）。
-const CACHE = 'aolingo-v4';
+const CACHE = 'aolingo-v5';
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
@@ -13,7 +13,7 @@ const CORE = [
   'js/qtypes/index.js', 'js/qtypes/choice.js', 'js/qtypes/truefalse.js', 'js/qtypes/match.js',
   'js/qtypes/order.js', 'js/qtypes/fill.js',
   'js/views/common.js', 'js/views/home.js', 'js/views/map.js', 'js/views/lesson.js',
-  'js/views/review.js', 'js/views/settings.js', 'js/views/exam.js',
+  'js/views/review.js', 'js/views/settings.js', 'js/views/exam.js', 'js/views/welcome.js',
   'content/catalog.json', 'content/gamification.json',
 ];
 

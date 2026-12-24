@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "levelLabels": { "grade": "学年", "subject": "科目", "field": "分野", "unit": "単元", "theme": "テーマ", "term": "学期" },
   "terms": [
-    { "id": "term1", "title": "1学期" },
-    { "id": "term2", "title": "2学期" },
-    { "id": "term3", "title": "3学期" }
+    { "id": "term1", "title": "1学期", "months": [4, 5, 6, 7] },
+    { "id": "term2", "title": "2学期", "months": [8, 9, 10, 11, 12] },
+    { "id": "term3", "title": "3学期", "months": [1, 2, 3] }
   ],
   "grades": [
     { "id": "jhs1", "title": "中学1年", "short": "中1", "stage": "中学校" },

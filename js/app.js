@@ -9,19 +9,21 @@ import { lessonView, resultView } from './views/lesson.js';
 import { reviewView, recordsView } from './views/review.js';
 import { settingsView } from './views/settings.js';
 import { examView } from './views/exam.js';
+import { welcomeView } from './views/welcome.js';
 import { examUnitIds } from './engine/exam.js';
 import { configureFx } from './util/fx.js';
 
 const ROUTES = {
   home: homeView, map: mapView, unit: unitView, lesson: lessonView, result: resultView,
-  review: reviewView, records: recordsView, settings: settingsView, exam: examView,
+  review: reviewView, records: recordsView, settings: settingsView, exam: examView, welcome: welcomeView,
 };
 const NAV = [
   ['home', 'ホーム', '🏠'], ['map', 'マップ', '🗺️'], ['review', '復習', '🔁'],
   ['records', 'きろく', '🏅'], ['settings', '設定', '⚙️'],
 ];
-const NAV_OWNER = { unit: 'map', exam: 'home' };       // どのタブを光らせるか
-const FULLSCREEN = new Set(['lesson', 'result']); // 下部ナビを隠す画面
+const NAV_OWNER = { unit: 'map', exam: 'home' };
+const FIRST_RUN = 'welcome';             // 初回（学年・学期をまだえらんでいない）に出す画面       // どのタブを光らせるか
+const FULLSCREEN = new Set(['lesson', 'result', 'welcome']); // 下部ナビを隠す画面
 
 const viewEl = document.getElementById('view');
 const navEl = document.getElementById('nav');
@@ -87,7 +89,8 @@ function renderNav(active) {
 async function render(keepScroll = false) {
   const seq = ++renderSeq;
   configureFx(store.state.settings);
-  const { name, args } = parseHash();
+  let { name, args } = parseHash();
+  if (!store.state.settings.onboarded && content.index?.grades.length) { name = FIRST_RUN; args = []; }
   const scrollY = window.scrollY;
   renderNav(name);
   try {

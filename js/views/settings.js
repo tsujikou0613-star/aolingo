@@ -52,6 +52,12 @@ export function settingsView(ctx) {
     pageHeader('設定'),
     h('section', { class: 'card' },
       h('h2', null, '学習設定'),
+      h('div', { class: 'card__row' }, h('span', null, '学年と学期'),
+        h('a', { class: 'btn btn--small', href: '#/welcome' }, (() => {
+          const g = ctx.content.index.grades.find((x) => x.id === state.settings.gradeId);
+          const t = ctx.content.index.terms.find((x) => x.id === state.settings.termId);
+          return g ? [g.short || g.title, t?.title].filter(Boolean).join('・') + ' ✎' : 'えらぶ';
+        })())),
       h('div', { class: 'card__row' }, h('span', null, '1回の問題数'),
         segmented([[5, '5問'], [10, '10問']], state.settings.lessonSize, (v) => set({ lessonSize: v }))),
       h('div', { class: 'card__row' }, h('span', null, '1日の目標'),

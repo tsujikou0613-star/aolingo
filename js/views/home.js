@@ -5,7 +5,8 @@ import { levelInfo, currentStreak, titleFor } from '../engine/gamify.js';
 import { statTile, progressBar } from './common.js';
 import { questionSummary } from '../qtypes/index.js';
 import { examCard } from './exam.js';
-import { examUnitIds } from '../engine/exam.js';
+import { examUnitIds, startCandidates, pickStartUnit } from '../engine/exam.js';
+import { summarize } from '../engine/srs.js';
 
 export async function homeView(ctx) {
   const { state } = ctx.store;
@@ -24,8 +25,17 @@ export async function homeView(ctx) {
     const id = state.sessions[i].unitId;
     if (id && index.units.has(id) && !recent.includes(id)) recent.push(id);
   }
-  const startUnitId = recent[0] || ctx.content.defaultUnitId();
+  // 「学習スタート」で始める単元：えらんだ学年・学期の中から、まだ終わっていない単元
+  const { gradeId, termId } = state.settings;
+  const candidates = startCandidates(index, gradeId, termId);
+  const stats = new Map();
+  for (const id of new Set([recent[0], ...candidates].filter(Boolean))) {
+    stats.set(id, summarize(await ctx.content.loadPack(id), state.progress, now));
+  }
+  const startUnitId = pickStartUnit({ recentId: recent[0] || null, candidates, stats }) || ctx.content.defaultUnitId();
   const startUnit = startUnitId && index.units.get(startUnitId).unit;
+  const myGrade = index.grades.find((g) => g.id === gradeId);
+  const myTerm = index.terms.find((t) => t.id === termId);
 
   // おすすめの復習
   const due = ctx.store.reviewRecords(now).filter((r) => ctx.content.hasPack(r.unitId));
@@ -39,7 +49,8 @@ export async function homeView(ctx) {
     h('header', { class: 'hero' },
       h('div', { class: 'hero__top' },
         h('div', null,
-          h('p', { class: 'hero__app' }, 'Aolingo'),
+          h('p', { class: 'hero__app' }, 'Aolingo',
+            myGrade && h('a', { class: 'hero__me', href: '#/welcome' }, [myGrade.short || myGrade.title, myTerm?.title].filter(Boolean).join('・'), ' ✎')),
           h('p', { class: 'hero__title' }, `Lv.${lv.level} ${titleFor(game.titles, lv.level)}`)),
         h('div', { class: 'streak' + (streak > 0 ? ' is-on' : '') },
           h('span', { 'aria-hidden': 'true' }, '🔥'), h('b', null, String(streak)), h('small', null, '日連続'))),

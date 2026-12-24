@@ -44,3 +44,28 @@ export function nextExamUnit(stats) {
   }
   return best ? best.unitId : null;
 }
+
+/** その月にあたる学期（catalog.json の terms の months で決まる）。なければ null */
+export function termForMonth(terms, month) {
+  return (terms || []).find((t) => (t.months || []).includes(month))?.id ?? null;
+}
+
+/** 「学習スタート」の候補：えらんだ学年・学期の単元 → なければその学年の全単元（どちらも問題のあるもの） */
+export function startCandidates(index, gradeId, termId) {
+  if (!gradeId) return [];
+  const inTerm = termId ? unitIdsForTerm(index, gradeId, termId) : [];
+  if (inTerm.length) return inTerm;
+  return [...index.units.entries()].filter(([, i]) => i.gradeId === gradeId && i.unit.pack).map(([id]) => id);
+}
+
+/**
+ * 「学習スタート」で始める単元。
+ * 1) 最近の単元がまだ途中ならそれを続ける  2) 候補のうち、まだ終わっていない最初の単元（並び順）
+ * 3) 全部終わっていれば、最近の単元か候補の先頭
+ * @param stats Map(unitId → { total, cleared })
+ */
+export function pickStartUnit({ recentId, candidates, stats }) {
+  const open = (id) => { const s = stats.get(id); return !!s && s.total > 0 && s.cleared < s.total; };
+  if (recentId && open(recentId)) return recentId;
+  return candidates.find(open) || recentId || candidates[0] || null;
+}
