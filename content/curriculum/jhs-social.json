@@ -1,0 +1,1638 @@
+{
+  "schemaVersion": 1,
+  "note": "tools/build_curriculum.py が生成。単元構成は東京書籍「新編 新しい社会」（令和7年度〜）に準拠。学期(term)は発行者の標準計画で、学校により異なる。",
+  "entries": [
+    {
+      "gradeId": "jhs1",
+      "subjectId": "social",
+      "fields": [
+        {
+          "id": "history",
+          "title": "歴史",
+          "icon": "🏯",
+          "units": [
+            {
+              "id": "jhs-history-c1s1",
+              "title": "歴史をとらえる見方・考え方",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "時期や年代の表し方、歴史の流れのとらえ方、時代の特色のとらえ方",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "時期や年代の表し方"
+                },
+                {
+                  "id": "t2",
+                  "title": "歴史の流れのとらえ方"
+                },
+                {
+                  "id": "t3",
+                  "title": "時代の特色のとらえ方"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 A(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第1章 歴史へのとびら 1節",
+                    "pages": "p.8〜15"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c1s2",
+              "title": "身近な地域の歴史",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 A(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第1章 歴史へのとびら 2節",
+                    "pages": "p.16〜21"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c2s1",
+              "title": "世界の古代文明と宗教のおこり",
+              "term": "1〜2学期",
+              "terms": [
+                "term1",
+                "term2"
+              ],
+              "summary": "人類の出現と進化、古代文明のおこりと発展、中国文明の発展ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "人類の出現と進化"
+                },
+                {
+                  "id": "t2",
+                  "title": "古代文明のおこりと発展"
+                },
+                {
+                  "id": "t3",
+                  "title": "中国文明の発展"
+                },
+                {
+                  "id": "t4",
+                  "title": "ギリシャ・ローマの文明"
+                },
+                {
+                  "id": "t5",
+                  "title": "宗教のおこりと三大宗教"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第2章 古代までの日本 1節",
+                    "pages": "p.24〜33"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c2s2",
+              "title": "日本列島の誕生と大陸との交流",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "旧石器時代と縄文時代の暮らし、弥生時代の暮らしと邪馬台国、大王の時代",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "旧石器時代と縄文時代の暮らし"
+                },
+                {
+                  "id": "t2",
+                  "title": "弥生時代の暮らしと邪馬台国"
+                },
+                {
+                  "id": "t3",
+                  "title": "大王の時代"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第2章 古代までの日本 2節",
+                    "pages": "p.34〜39"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c2s3",
+              "title": "古代国家の歩みと東アジア世界",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "聖徳太子の政治改革、東アジアの緊張と律令国家への歩み、律令国家の成立と平城京ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "聖徳太子の政治改革"
+                },
+                {
+                  "id": "t2",
+                  "title": "東アジアの緊張と律令国家への歩み"
+                },
+                {
+                  "id": "t3",
+                  "title": "律令国家の成立と平城京"
+                },
+                {
+                  "id": "t4",
+                  "title": "奈良時代の人々の暮らし"
+                },
+                {
+                  "id": "t5",
+                  "title": "天平文化"
+                },
+                {
+                  "id": "t6",
+                  "title": "平安京と律令国家の変化"
+                },
+                {
+                  "id": "t7",
+                  "title": "摂関政治の時代"
+                },
+                {
+                  "id": "t8",
+                  "title": "国風文化"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第2章 古代までの日本 3節",
+                    "pages": "p.42〜59"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c3s1",
+              "title": "武士の政権の成立",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "武士の成長、院政から武士の政権へ、鎌倉幕府の成立と執権政治ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "武士の成長"
+                },
+                {
+                  "id": "t2",
+                  "title": "院政から武士の政権へ"
+                },
+                {
+                  "id": "t3",
+                  "title": "鎌倉幕府の成立と執権政治"
+                },
+                {
+                  "id": "t4",
+                  "title": "武士と民衆の生活"
+                },
+                {
+                  "id": "t5",
+                  "title": "鎌倉時代の文化と宗教"
+                }
+              ],
+              "pack": "questions/jhs-history-c3s1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第3章 中世の日本 1節",
+                    "pages": "p.66〜75"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c3s2",
+              "title": "ユーラシアの動きと武士の政治の展開",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "中世のユーラシア大陸、モンゴル帝国とユーラシア世界、モンゴルの襲来ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "中世のユーラシア大陸"
+                },
+                {
+                  "id": "t2",
+                  "title": "モンゴル帝国とユーラシア世界"
+                },
+                {
+                  "id": "t3",
+                  "title": "モンゴルの襲来"
+                },
+                {
+                  "id": "t4",
+                  "title": "南北朝の動乱と室町幕府"
+                },
+                {
+                  "id": "t5",
+                  "title": "東アジアとの交流"
+                },
+                {
+                  "id": "t6",
+                  "title": "産業の発達と民衆の生活"
+                },
+                {
+                  "id": "t7",
+                  "title": "応仁の乱と戦国大名"
+                },
+                {
+                  "id": "t8",
+                  "title": "室町文化とその広がり"
+                }
+              ],
+              "pack": "questions/jhs-history-c3s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第3章 中世の日本 2節",
+                    "pages": "p.76〜93"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "geography",
+          "title": "地理",
+          "icon": "🌍",
+          "units": [
+            {
+              "id": "jhs-geo-p1c1",
+              "title": "世界の姿",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 A(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第1編 第1章",
+                    "pages": "p.8〜21"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p1c2",
+              "title": "日本の姿",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 A(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第1編 第2章",
+                    "pages": "p.22〜33"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c1",
+              "title": "人々の生活と環境",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第1章",
+                    "pages": "p.34〜57"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c2s1",
+              "title": "アジア州",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第2章 1節",
+                    "pages": "p.60〜77"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c2s2",
+              "title": "ヨーロッパ州",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第2章 2節",
+                    "pages": "p.78〜91"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c2s3",
+              "title": "アフリカ州",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第2章 3節",
+                    "pages": "p.92〜103"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c2s4",
+              "title": "北アメリカ州",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第2章 4節",
+                    "pages": "p.104〜117"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c2s5",
+              "title": "南アメリカ州",
+              "term": "2〜3学期",
+              "terms": [
+                "term2",
+                "term3"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第2章 5節",
+                    "pages": "p.118〜129"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p2c2s6",
+              "title": "オセアニア州",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第2編 第2章 6節",
+                    "pages": "p.130〜141"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gradeId": "jhs2",
+      "subjectId": "social",
+      "fields": [
+        {
+          "id": "history",
+          "title": "歴史",
+          "icon": "🏯",
+          "units": [
+            {
+              "id": "jhs-history-c4s1",
+              "title": "ヨーロッパ人との出会いと全国統一",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "ヨーロッパ世界の変化、ヨーロッパ世界の拡大、ヨーロッパ人との出会いほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "ヨーロッパ世界の変化"
+                },
+                {
+                  "id": "t2",
+                  "title": "ヨーロッパ世界の拡大"
+                },
+                {
+                  "id": "t3",
+                  "title": "ヨーロッパ人との出会い"
+                },
+                {
+                  "id": "t4",
+                  "title": "織田信長・豊臣秀吉による統一事業"
+                },
+                {
+                  "id": "t5",
+                  "title": "兵農分離と秀吉の対外政策"
+                },
+                {
+                  "id": "t6",
+                  "title": "桃山文化"
+                }
+              ],
+              "pack": "questions/jhs-history-c4s1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第4章 近世の日本 1節",
+                    "pages": "p.100〜111"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c4s2",
+              "title": "江戸幕府の成立と対外政策の変化",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "江戸幕府の成立と支配の仕組み、貿易の振興から「鎖国」へ、江戸時代の対外関係ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "江戸幕府の成立と支配の仕組み"
+                },
+                {
+                  "id": "t2",
+                  "title": "貿易の振興から「鎖国」へ"
+                },
+                {
+                  "id": "t3",
+                  "title": "江戸時代の対外関係"
+                },
+                {
+                  "id": "t4",
+                  "title": "琉球王国やアイヌ民族との関係"
+                },
+                {
+                  "id": "t5",
+                  "title": "さまざまな身分と暮らし"
+                }
+              ],
+              "pack": "questions/jhs-history-c4s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第4章 近世の日本 2節",
+                    "pages": "p.112〜123"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c4s3",
+              "title": "産業の発達と幕府政治の推移",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "農業や諸産業の発展、都市の繁栄と交通路の整備、幕府政治の安定と元禄文化ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "農業や諸産業の発展"
+                },
+                {
+                  "id": "t2",
+                  "title": "都市の繁栄と交通路の整備"
+                },
+                {
+                  "id": "t3",
+                  "title": "幕府政治の安定と元禄文化"
+                },
+                {
+                  "id": "t4",
+                  "title": "享保の改革と社会の変化"
+                },
+                {
+                  "id": "t5",
+                  "title": "田沼意次の政治と寛政の改革"
+                },
+                {
+                  "id": "t6",
+                  "title": "新しい学問と化政文化"
+                },
+                {
+                  "id": "t7",
+                  "title": "外国船の出現と天保の改革"
+                }
+              ],
+              "pack": "questions/jhs-history-c4s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第4章 近世の日本 3節",
+                    "pages": "p.124〜137"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c5s1",
+              "title": "欧米における近代化の進展",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "イギリスとアメリカの革命、フランス革命、ヨーロッパにおける国民意識の高まりほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "イギリスとアメリカの革命"
+                },
+                {
+                  "id": "t2",
+                  "title": "フランス革命"
+                },
+                {
+                  "id": "t3",
+                  "title": "ヨーロッパにおける国民意識の高まり"
+                },
+                {
+                  "id": "t4",
+                  "title": "ロシアとアメリカの拡大と発展"
+                },
+                {
+                  "id": "t5",
+                  "title": "産業革命と資本主義"
+                }
+              ],
+              "pack": "questions/jhs-history-c5s1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第5章 開国と近代日本の歩み 1節",
+                    "pages": "p.146〜155"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c5s2",
+              "title": "欧米の進出と日本の開国",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "欧米のアジア侵略、開国と不平等条約、開国後の政治と経済ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "欧米のアジア侵略"
+                },
+                {
+                  "id": "t2",
+                  "title": "開国と不平等条約"
+                },
+                {
+                  "id": "t3",
+                  "title": "開国後の政治と経済"
+                },
+                {
+                  "id": "t4",
+                  "title": "江戸幕府の滅亡"
+                }
+              ],
+              "pack": "questions/jhs-history-c5s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第5章 開国と近代日本の歩み 2節",
+                    "pages": "p.156〜163"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c5s3",
+              "title": "明治維新",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "新政府の成立、明治維新の三大改革、富国強兵と文明開化ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "新政府の成立"
+                },
+                {
+                  "id": "t2",
+                  "title": "明治維新の三大改革"
+                },
+                {
+                  "id": "t3",
+                  "title": "富国強兵と文明開化"
+                },
+                {
+                  "id": "t4",
+                  "title": "近代的な国際関係"
+                },
+                {
+                  "id": "t5",
+                  "title": "国境と領土の確定"
+                },
+                {
+                  "id": "t6",
+                  "title": "領土をめぐる問題の背景"
+                },
+                {
+                  "id": "t7",
+                  "title": "自由民権運動の高まり"
+                },
+                {
+                  "id": "t8",
+                  "title": "立憲制国家の成立"
+                }
+              ],
+              "pack": "questions/jhs-history-c5s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第5章 開国と近代日本の歩み 3節",
+                    "pages": "p.166〜181"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "geography",
+          "title": "地理",
+          "icon": "🌍",
+          "units": [
+            {
+              "id": "jhs-geo-p3c1",
+              "title": "地域調査の手法",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "調査テーマを決めよう、地形図を読み取ろう、調査計画を立てようほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "調査テーマを決めよう"
+                },
+                {
+                  "id": "t2",
+                  "title": "地形図を読み取ろう"
+                },
+                {
+                  "id": "t3",
+                  "title": "調査計画を立てよう"
+                },
+                {
+                  "id": "t4",
+                  "title": "野外調査に出よう"
+                },
+                {
+                  "id": "t5",
+                  "title": "調査の結果をまとめ発表しよう"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第1章",
+                    "pages": "p.144〜155"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c2",
+              "title": "日本の地域的特色",
+              "term": "1〜2学期",
+              "terms": [
+                "term1",
+                "term2"
+              ],
+              "summary": "地形から見た日本の特色、気候から見た日本の特色、日本で見られるさまざまな自然災害ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "地形から見た日本の特色"
+                },
+                {
+                  "id": "t2",
+                  "title": "気候から見た日本の特色"
+                },
+                {
+                  "id": "t3",
+                  "title": "日本で見られるさまざまな自然災害"
+                },
+                {
+                  "id": "t4",
+                  "title": "防災・減災に向けた取り組みと課題"
+                },
+                {
+                  "id": "t5",
+                  "title": "人口から見た日本の特色"
+                },
+                {
+                  "id": "t6",
+                  "title": "資源・エネルギーから見た日本の特色"
+                },
+                {
+                  "id": "t7",
+                  "title": "産業から見た日本の特色"
+                },
+                {
+                  "id": "t8",
+                  "title": "交通・通信から見た日本の特色"
+                },
+                {
+                  "id": "t9",
+                  "title": "さまざまな視点から日本を地域区分しよう"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第2章",
+                    "pages": "p.156〜182"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s1",
+              "title": "九州地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "九州地方をながめて、自然がもたらす災害や困難、自然を生かした生活や産業ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "九州地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "自然がもたらす災害や困難"
+                },
+                {
+                  "id": "t3",
+                  "title": "自然を生かした生活や産業"
+                },
+                {
+                  "id": "t4",
+                  "title": "環境と開発の両立を目指して"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 1節",
+                    "pages": "p.184〜195"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s2",
+              "title": "中国・四国地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "中国・四国地方をながめて、交通網の整備と人々の生活の変化、交通網の整備と産業の変化ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "中国・四国地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "交通網の整備と人々の生活の変化"
+                },
+                {
+                  "id": "t3",
+                  "title": "交通網の整備と産業の変化"
+                },
+                {
+                  "id": "t4",
+                  "title": "人・物・情報で結ばれる地域と世界"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 2節",
+                    "pages": "p.196〜207"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s3",
+              "title": "近畿地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "近畿地方をながめて、大都市圏の形成と古都の歴史、ニュータウンの変化と農村の変化ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "近畿地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "大都市圏の形成と古都の歴史"
+                },
+                {
+                  "id": "t3",
+                  "title": "ニュータウンの変化と農村の変化"
+                },
+                {
+                  "id": "t4",
+                  "title": "山村・漁村の暮らしと地域の結び付きの変化"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 3節",
+                    "pages": "p.208〜219"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s4",
+              "title": "中部地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "中部地方をながめて、中京工業地帯と東海の産業、中央高地の産業の移り変わりほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "中部地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "中京工業地帯と東海の産業"
+                },
+                {
+                  "id": "t3",
+                  "title": "中央高地の産業の移り変わり"
+                },
+                {
+                  "id": "t4",
+                  "title": "北陸の米づくりと個性ある地場産業"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s4.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 4節",
+                    "pages": "p.220〜231"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s5",
+              "title": "関東地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "関東地方をながめて、世界や日本と結び付く東京、通勤・通学で結び付く東京大都市圏ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "関東地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "世界や日本と結び付く東京"
+                },
+                {
+                  "id": "t3",
+                  "title": "通勤・通学で結び付く東京大都市圏"
+                },
+                {
+                  "id": "t4",
+                  "title": "人や物が集まる大消費地の関東地方"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s5.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 5節",
+                    "pages": "p.232〜243"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s6",
+              "title": "東北地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "東北地方をながめて、伝統行事と生活・文化、伝統産業の変化とグローバル化ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "東北地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "伝統行事と生活・文化"
+                },
+                {
+                  "id": "t3",
+                  "title": "伝統産業の変化とグローバル化"
+                },
+                {
+                  "id": "t4",
+                  "title": "記憶の継承と地域づくり"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s6.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 6節",
+                    "pages": "p.244〜255"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c3s7",
+              "title": "北海道地方",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "北海道地方をながめて、自然を生かした生活や産業、厳しい自然や社会の変化への対応ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "北海道地方をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "自然を生かした生活や産業"
+                },
+                {
+                  "id": "t3",
+                  "title": "厳しい自然や社会の変化への対応"
+                },
+                {
+                  "id": "t4",
+                  "title": "世界とのつながりと環境とのかかわり"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c3s7.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(3)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第3章 7節",
+                    "pages": "p.256〜268"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-geo-p3c4",
+              "title": "持続可能な地域の在り方",
+              "term": "2〜3学期",
+              "terms": [
+                "term2",
+                "term3"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(4)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 地理",
+                    "chapter": "第3編 第4章",
+                    "pages": "p.269〜279"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "map-training",
+          "title": "地図トレーニング",
+          "icon": "🗾",
+          "units": [
+            {
+              "id": "jhs-map-prefectures",
+              "title": "都道府県マスター",
+              "term": "いつでも",
+              "summary": "47都道府県の位置と県庁所在地を、地図をタップして覚える",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "北海道地方"
+                },
+                {
+                  "id": "t2",
+                  "title": "東北地方"
+                },
+                {
+                  "id": "t3",
+                  "title": "関東地方"
+                },
+                {
+                  "id": "t4",
+                  "title": "中部地方"
+                },
+                {
+                  "id": "t5",
+                  "title": "近畿地方"
+                },
+                {
+                  "id": "t6",
+                  "title": "中国・四国地方"
+                },
+                {
+                  "id": "t7",
+                  "title": "九州地方"
+                }
+              ],
+              "pack": "questions/jhs-map-prefectures.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 A(1) 日本の地域構成",
+                "textbooks": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gradeId": "jhs3",
+      "subjectId": "social",
+      "fields": [
+        {
+          "id": "history",
+          "title": "歴史",
+          "icon": "🏯",
+          "units": [
+            {
+              "id": "jhs-history-c5s4",
+              "title": "日清・日露戦争と近代産業",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "欧米列強の侵略と条約改正、日清戦争、日露戦争ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "欧米列強の侵略と条約改正"
+                },
+                {
+                  "id": "t2",
+                  "title": "日清戦争"
+                },
+                {
+                  "id": "t3",
+                  "title": "日露戦争"
+                },
+                {
+                  "id": "t4",
+                  "title": "韓国と中国"
+                },
+                {
+                  "id": "t5",
+                  "title": "産業革命の進展"
+                },
+                {
+                  "id": "t6",
+                  "title": "近代文化の形成"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第5章 開国と近代日本の歩み 4節",
+                    "pages": "p.184〜197"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c6s1",
+              "title": "第一次世界大戦と日本",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "第一次世界大戦、ロシア革命、国際協調の高まりほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "第一次世界大戦"
+                },
+                {
+                  "id": "t2",
+                  "title": "ロシア革命"
+                },
+                {
+                  "id": "t3",
+                  "title": "国際協調の高まり"
+                },
+                {
+                  "id": "t4",
+                  "title": "アジアの民族運動"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第6章 二度の世界大戦と日本 1節",
+                    "pages": "p.204〜211"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c6s2",
+              "title": "大正デモクラシーの時代",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "大正デモクラシーと政党内閣の成立、広がる社会運動と男子普通選挙の実現、新しい文化と生活",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "大正デモクラシーと政党内閣の成立"
+                },
+                {
+                  "id": "t2",
+                  "title": "広がる社会運動と男子普通選挙の実現"
+                },
+                {
+                  "id": "t3",
+                  "title": "新しい文化と生活"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第6章 二度の世界大戦と日本 2節",
+                    "pages": "p.212〜219"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c6s3",
+              "title": "世界恐慌と日本の中国侵略",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "世界恐慌と各国の対策、欧米の情勢とファシズム、昭和恐慌と政党内閣の危機ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "世界恐慌と各国の対策"
+                },
+                {
+                  "id": "t2",
+                  "title": "欧米の情勢とファシズム"
+                },
+                {
+                  "id": "t3",
+                  "title": "昭和恐慌と政党内閣の危機"
+                },
+                {
+                  "id": "t4",
+                  "title": "満州事変と軍部の台頭"
+                },
+                {
+                  "id": "t5",
+                  "title": "日中戦争と戦時体制"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第6章 二度の世界大戦と日本 3節",
+                    "pages": "p.220〜229"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c6s4",
+              "title": "第二次世界大戦と日本",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "第二次世界大戦の始まり、太平洋戦争の開始、戦時下の人々ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "第二次世界大戦の始まり"
+                },
+                {
+                  "id": "t2",
+                  "title": "太平洋戦争の開始"
+                },
+                {
+                  "id": "t3",
+                  "title": "戦時下の人々"
+                },
+                {
+                  "id": "t4",
+                  "title": "戦争の終結"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第6章 二度の世界大戦と日本 4節",
+                    "pages": "p.230〜237"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c7s1",
+              "title": "戦後日本の出発",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "占領下の日本、民主化と日本国憲法",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "占領下の日本"
+                },
+                {
+                  "id": "t2",
+                  "title": "民主化と日本国憲法"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第7章 現代の日本と私たち 1節",
+                    "pages": "p.246〜249"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c7s2",
+              "title": "冷戦と日本の発展",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "冷戦の開始と植民地の解放、独立の回復と55年体制、緊張緩和と日本外交ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "冷戦の開始と植民地の解放"
+                },
+                {
+                  "id": "t2",
+                  "title": "独立の回復と55年体制"
+                },
+                {
+                  "id": "t3",
+                  "title": "緊張緩和と日本外交"
+                },
+                {
+                  "id": "t4",
+                  "title": "日本の高度経済成長"
+                },
+                {
+                  "id": "t5",
+                  "title": "マスメディアと現代の文化"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第7章 現代の日本と私たち 2節",
+                    "pages": "p.250〜259"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-history-c7s3",
+              "title": "新たな時代の日本と世界",
+              "term": "1学期",
+              "terms": [
+                "term1"
+              ],
+              "summary": "冷戦後の国際社会、変化する冷戦後の日本、持続可能な社会の実現に向けて",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "冷戦後の国際社会"
+                },
+                {
+                  "id": "t2",
+                  "title": "変化する冷戦後の日本"
+                },
+                {
+                  "id": "t3",
+                  "title": "持続可能な社会の実現に向けて"
+                }
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 歴史",
+                    "chapter": "第7章 現代の日本と私たち 3節",
+                    "pages": "p.260〜269"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "civics",
+          "title": "公民",
+          "icon": "⚖️",
+          "units": [
+            {
+              "id": "jhs-civics-c1",
+              "title": "現代社会と私たち",
+              "term": "1〜2学期",
+              "terms": [
+                "term1",
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第1章"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c2",
+              "title": "個人の尊重と日本国憲法",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第2章"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c3",
+              "title": "現代の民主政治と社会",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第3章"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c4",
+              "title": "私たちの暮らしと経済",
+              "term": "2〜3学期",
+              "terms": [
+                "term2",
+                "term3"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第4章"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c5",
+              "title": "地球社会と私たち",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第5章"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

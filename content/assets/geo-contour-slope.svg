@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="sans-serif">
+  <rect width="480" height="240" rx="12" fill="#f8fafc"/>
+  <ellipse cx="238" cy="112" rx="170" ry="94" fill="#f9f1e2" stroke="#8b5a2b" stroke-width="1.5"/>
+  <ellipse cx="216" cy="112" rx="135" ry="75" fill="#f3e2c7" stroke="#8b5a2b" stroke-width="1.5"/>
+  <ellipse cx="194" cy="112" rx="100" ry="56" fill="#eccfa8" stroke="#8b5a2b" stroke-width="1.5"/>
+  <ellipse cx="172" cy="112" rx="65" ry="37" fill="#e4b98a" stroke="#8b5a2b" stroke-width="1.5"/>
+  <ellipse cx="150" cy="112" rx="30" ry="18" fill="#d9a066" stroke="#8b5a2b" stroke-width="1.5"/>
+  <path d="M150 104 l7 12 h-14 z" fill="#334155"/>
+  <text x="150" y="98" text-anchor="middle" font-size="12" fill="#334155">山頂</text>
+  <path d="M140 112 H52" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+  <path d="M160 112 H424" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+  <circle cx="36" cy="112" r="15" fill="#dc2626"/><text x="36" y="118" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">A</text>
+  <circle cx="442" cy="112" r="15" fill="#1d4ed8"/><text x="442" y="118" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">B</text>
+  <text x="240" y="228" text-anchor="middle" font-size="12" fill="#334155">山を真上から見た等高線の模式図（等高線は同じ高さごとに引かれている）</text>
+</svg>

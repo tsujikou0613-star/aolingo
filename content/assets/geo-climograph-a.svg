@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" font-family="sans-serif">
+  <rect width="420" height="270" rx="12" fill="#f8fafc"/>
+  <path d="M60 220 H360" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="54" y="224" text-anchor="end" font-size="11" fill="#dc2626">-10</text>
+  <text x="366" y="224" font-size="11" fill="#1d4ed8">0</text>
+  <path d="M60 175 H360" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="54" y="179" text-anchor="end" font-size="11" fill="#dc2626">0</text>
+  <text x="366" y="179" font-size="11" fill="#1d4ed8">100</text>
+  <path d="M60 130 H360" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="54" y="134" text-anchor="end" font-size="11" fill="#dc2626">10</text>
+  <text x="366" y="134" font-size="11" fill="#1d4ed8">200</text>
+  <path d="M60 85 H360" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="54" y="89" text-anchor="end" font-size="11" fill="#dc2626">20</text>
+  <text x="366" y="89" font-size="11" fill="#1d4ed8">300</text>
+  <path d="M60 40 H360" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="54" y="44" text-anchor="end" font-size="11" fill="#dc2626">30</text>
+  <text x="366" y="44" font-size="11" fill="#1d4ed8">400</text>
+  <rect x="64" y="94.00000000000001" width="17" height="125.99999999999999" fill="#60a5fa"/>
+  <text x="72.5" y="234" text-anchor="middle" font-size="11" fill="#334155">1</text>
+  <rect x="89" y="139" width="17" height="81" fill="#60a5fa"/>
+  <text x="97.5" y="234" text-anchor="middle" font-size="11" fill="#334155">2</text>
+  <rect x="114" y="152.5" width="17" height="67.5" fill="#60a5fa"/>
+  <text x="122.5" y="234" text-anchor="middle" font-size="11" fill="#334155">3</text>
+  <rect x="139" y="166" width="17" height="54" fill="#60a5fa"/>
+  <text x="147.5" y="234" text-anchor="middle" font-size="11" fill="#334155">4</text>
+  <rect x="164" y="166" width="17" height="54" fill="#60a5fa"/>
+  <text x="172.5" y="234" text-anchor="middle" font-size="11" fill="#334155">5</text>
+  <rect x="189" y="148" width="17" height="72" fill="#60a5fa"/>
+  <text x="197.5" y="234" text-anchor="middle" font-size="11" fill="#334155">6</text>
+  <rect x="214" y="120.99999999999999" width="17" height="99.00000000000001" fill="#60a5fa"/>
+  <text x="222.5" y="234" text-anchor="middle" font-size="11" fill="#334155">7</text>
+  <rect x="239" y="143.5" width="17" height="76.5" fill="#60a5fa"/>
+  <text x="247.5" y="234" text-anchor="middle" font-size="11" fill="#334155">8</text>
+  <rect x="264" y="125.5" width="17" height="94.5" fill="#60a5fa"/>
+  <text x="272.5" y="234" text-anchor="middle" font-size="11" fill="#334155">9</text>
+  <rect x="289" y="139" width="17" height="81" fill="#60a5fa"/>
+  <text x="297.5" y="234" text-anchor="middle" font-size="11" fill="#334155">10</text>
+  <rect x="314" y="103" width="17" height="117" fill="#60a5fa"/>
+  <text x="322.5" y="234" text-anchor="middle" font-size="11" fill="#334155">11</text>
+  <rect x="339" y="85" width="17" height="135" fill="#60a5fa"/>
+  <text x="347.5" y="234" text-anchor="middle" font-size="11" fill="#334155">12</text>
+  <polyline points="72.5,161.5 97.5,161.5 122.5,148 147.5,120.99999999999999 172.5,98.49999999999999 197.5,80.5 222.5,62.5 247.5,53.5 272.5,76 297.5,103 322.5,125.5 347.5,148" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="72.5" cy="161.5" r="3" fill="#dc2626"/>
+  <circle cx="97.5" cy="161.5" r="3" fill="#dc2626"/>
+  <circle cx="122.5" cy="148" r="3" fill="#dc2626"/>
+  <circle cx="147.5" cy="120.99999999999999" r="3" fill="#dc2626"/>
+  <circle cx="172.5" cy="98.49999999999999" r="3" fill="#dc2626"/>
+  <circle cx="197.5" cy="80.5" r="3" fill="#dc2626"/>
+  <circle cx="222.5" cy="62.5" r="3" fill="#dc2626"/>
+  <circle cx="247.5" cy="53.5" r="3" fill="#dc2626"/>
+  <circle cx="272.5" cy="76" r="3" fill="#dc2626"/>
+  <circle cx="297.5" cy="103" r="3" fill="#dc2626"/>
+  <circle cx="322.5" cy="125.5" r="3" fill="#dc2626"/>
+  <circle cx="347.5" cy="148" r="3" fill="#dc2626"/>
+  <path d="M60 40 V220 H360 V40" stroke="#334155" stroke-width="1.5" fill="none"/>
+  <text x="54" y="24" text-anchor="end" font-size="11" fill="#dc2626">気温(℃)</text>
+  <text x="346" y="24" font-size="11" fill="#1d4ed8">降水量(mm)</text>
+  <text x="210" y="250" text-anchor="middle" font-size="11" fill="#334155">月</text>
+  <text x="210" y="262" text-anchor="middle" font-size="11" fill="#334155">折れ線：月別平均気温　棒：月別降水量（模式的な値）</text>
+</svg>

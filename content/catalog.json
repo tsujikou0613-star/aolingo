@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "levelLabels": { "grade": "学年", "subject": "科目", "field": "分野", "unit": "単元", "theme": "テーマ", "term": "学期" },
+  "terms": [
+    { "id": "term1", "title": "1学期" },
+    { "id": "term2", "title": "2学期" },
+    { "id": "term3", "title": "3学期" }
+  ],
+  "grades": [
+    { "id": "jhs1", "title": "中学1年", "short": "中1", "stage": "中学校" },
+    { "id": "jhs2", "title": "中学2年", "short": "中2", "stage": "中学校" },
+    { "id": "jhs3", "title": "中学3年", "short": "中3", "stage": "中学校" }
+  ],
+  "subjects": [
+    { "id": "social", "title": "社会", "icon": "🌏", "color": "#0e9f6e" }
+  ],
+  "featuredUnitId": "jhs-history-c5s1",
+  "curricula": ["curriculum/jhs-social.json"],
+  "gamification": "gamification.json"
+}

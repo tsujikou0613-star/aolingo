@@ -1,0 +1,12 @@
+{
+  "name": "aolingo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ゲーム感覚の学習アプリ Aolingo（静的Webアプリ・外部ライブラリなし）",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test",
+    "validate": "node tools/validate-content.mjs"
+  }
+}

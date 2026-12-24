@@ -1,0 +1,1668 @@
+{
+ "schemaVersion": 1,
+ "unitId": "jhs-map-prefectures",
+ "source": "Aolingoオリジナル問題（tools/build_prefecture_pack.py が地図データから自動生成。地図は Natural Earth をもとに作成）",
+ "questions": [
+  {
+   "id": "p01",
+   "theme": "t1",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "北海道をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "honshu-east"
+   },
+   "pick": "shape",
+   "answer": "JP-01",
+   "answerText": "北海道",
+   "explanation": "北海道は、日本のいちばん北にあり、面積が最も大きい都道府県です。道庁所在地は札幌市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p02",
+   "theme": "t2",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "青森県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku"
+   },
+   "pick": "shape",
+   "answer": "JP-02",
+   "answerText": "青森県",
+   "explanation": "青森県は、本州のいちばん北にあり、津軽海峡をはさんで北海道と向かい合っています。県庁所在地は青森市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p03",
+   "theme": "t2",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "岩手県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku"
+   },
+   "pick": "shape",
+   "answer": "JP-03",
+   "answerText": "岩手県",
+   "explanation": "岩手県は、東北地方の太平洋側にあり、面積は北海道に次いで大きい県です。県庁所在地は盛岡市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p04",
+   "theme": "t2",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "宮城県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku"
+   },
+   "pick": "shape",
+   "answer": "JP-04",
+   "answerText": "宮城県",
+   "explanation": "宮城県は、東北地方の太平洋側にあり、仙台平野が広がっています。県庁所在地は仙台市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p05",
+   "theme": "t2",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "秋田県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku"
+   },
+   "pick": "shape",
+   "answer": "JP-05",
+   "answerText": "秋田県",
+   "explanation": "秋田県は、東北地方の日本海側にあり、男鹿半島が突き出ています。県庁所在地は秋田市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p06",
+   "theme": "t2",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "山形県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku"
+   },
+   "pick": "shape",
+   "answer": "JP-06",
+   "answerText": "山形県",
+   "explanation": "山形県は、東北地方の日本海側にあり、最上川が流れています。県庁所在地は山形市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p07",
+   "theme": "t2",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "福島県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku"
+   },
+   "pick": "shape",
+   "answer": "JP-07",
+   "answerText": "福島県",
+   "explanation": "福島県は、東北地方のいちばん南にあり、関東地方と接しています。県庁所在地は福島市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p08",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "茨城県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-08",
+   "answerText": "茨城県",
+   "explanation": "茨城県は、関東地方の北東部にあり、太平洋に面しています。県庁所在地は水戸市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p09",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "栃木県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-09",
+   "answerText": "栃木県",
+   "explanation": "栃木県は、関東地方の北部にあり、海に面していない内陸県です。県庁所在地は宇都宮市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p10",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "群馬県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-10",
+   "answerText": "群馬県",
+   "explanation": "群馬県は、関東地方の北西部にあり、海に面していない内陸県です。県庁所在地は前橋市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p11",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "埼玉県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-11",
+   "answerText": "埼玉県",
+   "explanation": "埼玉県は、関東地方の中央部にあり、東京都の北にある内陸県です。県庁所在地はさいたま市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p12",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "千葉県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-12",
+   "answerText": "千葉県",
+   "explanation": "千葉県は、房総半島を中心とし、太平洋と東京湾に面しています。県庁所在地は千葉市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p13",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "東京都をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-13",
+   "answerText": "東京都",
+   "explanation": "東京都は、関東地方の南部にあり、東京湾に面した日本の首都です。都庁は新宿区にあります。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p14",
+   "theme": "t3",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "神奈川県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto"
+   },
+   "pick": "shape",
+   "answer": "JP-14",
+   "answerText": "神奈川県",
+   "explanation": "神奈川県は、関東地方の南西部にあり、東京都の南にあります。県庁所在地は横浜市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p15",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "新潟県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-15",
+   "answerText": "新潟県",
+   "explanation": "新潟県は、中部地方の日本海側に細長くのび、越後平野が広がっています。県庁所在地は新潟市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p16",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "富山県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-16",
+   "answerText": "富山県",
+   "explanation": "富山県は、北陸にあり、富山湾に面しています。県庁所在地は富山市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p17",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "石川県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-17",
+   "answerText": "石川県",
+   "explanation": "石川県は、北陸にあり、能登半島が日本海に突き出ています。県庁所在地は金沢市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p18",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "福井県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-18",
+   "answerText": "福井県",
+   "explanation": "福井県は、北陸のいちばん西にあり、若狭湾に面しています。県庁所在地は福井市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p19",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "山梨県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-19",
+   "answerText": "山梨県",
+   "explanation": "山梨県は、中央高地にある内陸県で、富士山の北側にあります。県庁所在地は甲府市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p20",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "長野県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-20",
+   "answerText": "長野県",
+   "explanation": "長野県は、中央高地にある内陸県で、8つの県と接しています。県庁所在地は長野市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p21",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "岐阜県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-21",
+   "answerText": "岐阜県",
+   "explanation": "岐阜県は、中部地方の内陸県で、愛知県の北にあります。県庁所在地は岐阜市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p22",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "静岡県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-22",
+   "answerText": "静岡県",
+   "explanation": "静岡県は、東海にあり、太平洋に面して東西に長い県です。県庁所在地は静岡市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p23",
+   "theme": "t4",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "愛知県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu"
+   },
+   "pick": "shape",
+   "answer": "JP-23",
+   "answerText": "愛知県",
+   "explanation": "愛知県は、東海にあり、知多半島と渥美半島が海に突き出ています。県庁所在地は名古屋市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p24",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "三重県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-24",
+   "answerText": "三重県",
+   "explanation": "三重県は、紀伊半島の東側にあり、伊勢湾に面しています。県庁所在地は津市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p25",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "滋賀県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-25",
+   "answerText": "滋賀県",
+   "explanation": "滋賀県は、近畿地方の内陸県で、中央に琵琶湖があります。県庁所在地は大津市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p26",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "京都府をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-26",
+   "answerText": "京都府",
+   "explanation": "京都府は、南北に細長く、北部は日本海に面しています。府庁所在地は京都市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p27",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "大阪府をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-27",
+   "answerText": "大阪府",
+   "explanation": "大阪府は、大阪湾に面し、面積は小さいものの人口が多い府です。府庁所在地は大阪市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p28",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "兵庫県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-28",
+   "answerText": "兵庫県",
+   "explanation": "兵庫県は、近畿地方の西部にあり、日本海と瀬戸内海の両方に面しています。県庁所在地は神戸市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p29",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "奈良県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-29",
+   "answerText": "奈良県",
+   "explanation": "奈良県は、紀伊半島の中央にあり、海に面していない内陸県です。県庁所在地は奈良市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p30",
+   "theme": "t5",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "和歌山県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki"
+   },
+   "pick": "shape",
+   "answer": "JP-30",
+   "answerText": "和歌山県",
+   "explanation": "和歌山県は、紀伊半島の南西部にあり、太平洋に面しています。県庁所在地は和歌山市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p31",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "鳥取県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-31",
+   "answerText": "鳥取県",
+   "explanation": "鳥取県は、中国地方の日本海側（山陰）の東側にあります。県庁所在地は鳥取市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p32",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "島根県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-32",
+   "answerText": "島根県",
+   "explanation": "島根県は、中国地方の日本海側（山陰）の西側にあり、鳥取県の西にあります。県庁所在地は松江市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p33",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "岡山県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-33",
+   "answerText": "岡山県",
+   "explanation": "岡山県は、中国地方の瀬戸内海側（山陽）の東側にあります。県庁所在地は岡山市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p34",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "広島県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-34",
+   "answerText": "広島県",
+   "explanation": "広島県は、中国地方の瀬戸内海側（山陽）にあり、岡山県の西にあります。県庁所在地は広島市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p35",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "山口県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-35",
+   "answerText": "山口県",
+   "explanation": "山口県は、本州のいちばん西にあり、関門海峡をはさんで九州と向かい合っています。県庁所在地は山口市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p36",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "徳島県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-36",
+   "answerText": "徳島県",
+   "explanation": "徳島県は、四国の東部にあり、淡路島を通って兵庫県と結ばれています。県庁所在地は徳島市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p37",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "香川県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-37",
+   "answerText": "香川県",
+   "explanation": "香川県は、四国の北東部にあり、面積が最も小さい都道府県です。県庁所在地は高松市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p38",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "愛媛県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-38",
+   "answerText": "愛媛県",
+   "explanation": "愛媛県は、四国の北西部にあり、瀬戸内海に面しています。県庁所在地は松山市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p39",
+   "theme": "t6",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "高知県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku"
+   },
+   "pick": "shape",
+   "answer": "JP-39",
+   "answerText": "高知県",
+   "explanation": "高知県は、四国の南部にあり、太平洋に面して弓なりに広がっています。県庁所在地は高知市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p40",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "福岡県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-40",
+   "answerText": "福岡県",
+   "explanation": "福岡県は、九州の北部にあり、関門海峡をはさんで本州と向かい合っています。県庁所在地は福岡市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p41",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "佐賀県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-41",
+   "answerText": "佐賀県",
+   "explanation": "佐賀県は、九州の北西部にあり、福岡県と長崎県の間にあります。県庁所在地は佐賀市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p42",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "長崎県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-42",
+   "answerText": "長崎県",
+   "explanation": "長崎県は、九州の西のはしにあり、島や半島が多い県です。県庁所在地は長崎市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p43",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "熊本県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-43",
+   "answerText": "熊本県",
+   "explanation": "熊本県は、九州の中央部の西側にあり、阿蘇山があります。県庁所在地は熊本市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p44",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "大分県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-44",
+   "answerText": "大分県",
+   "explanation": "大分県は、九州の北東部にあり、瀬戸内海に面しています。県庁所在地は大分市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p45",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "宮崎県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-45",
+   "answerText": "宮崎県",
+   "explanation": "宮崎県は、九州の南東部にあり、太平洋に面しています。県庁所在地は宮崎市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p46",
+   "theme": "t7",
+   "type": "map-tap",
+   "difficulty": 1,
+   "prompt": "鹿児島県をタップしましょう。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kyushu"
+   },
+   "pick": "shape",
+   "answer": "JP-46",
+   "answerText": "鹿児島県",
+   "explanation": "鹿児島県は、九州本土のいちばん南にあり、薩摩半島と大隅半島があります。県庁所在地は鹿児島市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "p47",
+   "theme": "t7",
+   "type": "choice",
+   "difficulty": 1,
+   "prompt": "地図の右下の枠の中に示されている、色のついた県はどこですか。（実際には九州の南西の海上にあります）",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "all",
+    "shade": {
+     "JP-47": "hi"
+    },
+    "alt": "日本全体の地図。右下の枠内の島に色がついている"
+   },
+   "choices": [
+    {
+     "text": "沖縄県"
+    },
+    {
+     "text": "鹿児島県",
+     "why": "鹿児島県は九州本土のいちばん南にあります。"
+    },
+    {
+     "text": "長崎県",
+     "why": "長崎県は九州の西のはしにあります。"
+    },
+    {
+     "text": "高知県",
+     "why": "高知県は四国の南部にあります。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "沖縄県は、九州の南西の海上にあり、多くの島からなる県です。県庁所在地は那覇市です。",
+   "tags": [
+    "都道府県",
+    "位置"
+   ]
+  },
+  {
+   "id": "c01",
+   "theme": "t1",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、道庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "honshu-east",
+    "shade": {
+     "JP-01": "hi"
+    },
+    "alt": "北海道地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "札幌市"
+    },
+    {
+     "text": "仙台市",
+     "why": "仙台市は宮城県の県庁所在地です。"
+    },
+    {
+     "text": "盛岡市",
+     "why": "盛岡市は岩手県の県庁所在地です。"
+    },
+    {
+     "text": "名古屋市",
+     "why": "名古屋市は愛知県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは北海道です。北海道は、日本のいちばん北にあり、面積が最も大きい都道府県です。道庁所在地は札幌市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c03",
+   "theme": "t2",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku",
+    "shade": {
+     "JP-03": "hi"
+    },
+    "alt": "東北地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "盛岡市"
+    },
+    {
+     "text": "青森市",
+     "why": "青森市は青森県の県庁所在地です。"
+    },
+    {
+     "text": "福島市",
+     "why": "福島市は福島県の県庁所在地です。"
+    },
+    {
+     "text": "山形市",
+     "why": "山形市は山形県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは岩手県です。岩手県は、東北地方の太平洋側にあり、面積は北海道に次いで大きい県です。県庁所在地は盛岡市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c04",
+   "theme": "t2",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "tohoku",
+    "shade": {
+     "JP-04": "hi"
+    },
+    "alt": "東北地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "仙台市"
+    },
+    {
+     "text": "山形市",
+     "why": "山形市は山形県の県庁所在地です。"
+    },
+    {
+     "text": "青森市",
+     "why": "青森市は青森県の県庁所在地です。"
+    },
+    {
+     "text": "福島市",
+     "why": "福島市は福島県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは宮城県です。宮城県は、東北地方の太平洋側にあり、仙台平野が広がっています。県庁所在地は仙台市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c08",
+   "theme": "t3",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto",
+    "shade": {
+     "JP-08": "hi"
+    },
+    "alt": "関東地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "水戸市"
+    },
+    {
+     "text": "横浜市",
+     "why": "横浜市は神奈川県の県庁所在地です。"
+    },
+    {
+     "text": "宇都宮市",
+     "why": "宇都宮市は栃木県の県庁所在地です。"
+    },
+    {
+     "text": "千葉市",
+     "why": "千葉市は千葉県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは茨城県です。茨城県は、関東地方の北東部にあり、太平洋に面しています。県庁所在地は水戸市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c09",
+   "theme": "t3",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto",
+    "shade": {
+     "JP-09": "hi"
+    },
+    "alt": "関東地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "宇都宮市"
+    },
+    {
+     "text": "さいたま市",
+     "why": "さいたま市は埼玉県の県庁所在地です。"
+    },
+    {
+     "text": "横浜市",
+     "why": "横浜市は神奈川県の県庁所在地です。"
+    },
+    {
+     "text": "千葉市",
+     "why": "千葉市は千葉県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは栃木県です。栃木県は、関東地方の北部にあり、海に面していない内陸県です。県庁所在地は宇都宮市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c10",
+   "theme": "t3",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto",
+    "shade": {
+     "JP-10": "hi"
+    },
+    "alt": "関東地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "前橋市"
+    },
+    {
+     "text": "宇都宮市",
+     "why": "宇都宮市は栃木県の県庁所在地です。"
+    },
+    {
+     "text": "さいたま市",
+     "why": "さいたま市は埼玉県の県庁所在地です。"
+    },
+    {
+     "text": "横浜市",
+     "why": "横浜市は神奈川県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは群馬県です。群馬県は、関東地方の北西部にあり、海に面していない内陸県です。県庁所在地は前橋市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c11",
+   "theme": "t3",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto",
+    "shade": {
+     "JP-11": "hi"
+    },
+    "alt": "関東地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "さいたま市"
+    },
+    {
+     "text": "前橋市",
+     "why": "前橋市は群馬県の県庁所在地です。"
+    },
+    {
+     "text": "宇都宮市",
+     "why": "宇都宮市は栃木県の県庁所在地です。"
+    },
+    {
+     "text": "千葉市",
+     "why": "千葉市は千葉県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは埼玉県です。埼玉県は、関東地方の中央部にあり、東京都の北にある内陸県です。県庁所在地はさいたま市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c14",
+   "theme": "t3",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kanto",
+    "shade": {
+     "JP-14": "hi"
+    },
+    "alt": "関東地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "横浜市"
+    },
+    {
+     "text": "前橋市",
+     "why": "前橋市は群馬県の県庁所在地です。"
+    },
+    {
+     "text": "千葉市",
+     "why": "千葉市は千葉県の県庁所在地です。"
+    },
+    {
+     "text": "さいたま市",
+     "why": "さいたま市は埼玉県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは神奈川県です。神奈川県は、関東地方の南西部にあり、東京都の南にあります。県庁所在地は横浜市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c17",
+   "theme": "t4",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu",
+    "shade": {
+     "JP-17": "hi"
+    },
+    "alt": "中部地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "金沢市"
+    },
+    {
+     "text": "新潟市",
+     "why": "新潟市は新潟県の県庁所在地です。"
+    },
+    {
+     "text": "岐阜市",
+     "why": "岐阜市は岐阜県の県庁所在地です。"
+    },
+    {
+     "text": "静岡市",
+     "why": "静岡市は静岡県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは石川県です。石川県は、北陸にあり、能登半島が日本海に突き出ています。県庁所在地は金沢市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c19",
+   "theme": "t4",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu",
+    "shade": {
+     "JP-19": "hi"
+    },
+    "alt": "中部地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "甲府市"
+    },
+    {
+     "text": "金沢市",
+     "why": "金沢市は石川県の県庁所在地です。"
+    },
+    {
+     "text": "新潟市",
+     "why": "新潟市は新潟県の県庁所在地です。"
+    },
+    {
+     "text": "富山市",
+     "why": "富山市は富山県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは山梨県です。山梨県は、中央高地にある内陸県で、富士山の北側にあります。県庁所在地は甲府市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c23",
+   "theme": "t4",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chubu",
+    "shade": {
+     "JP-23": "hi"
+    },
+    "alt": "中部地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "名古屋市"
+    },
+    {
+     "text": "金沢市",
+     "why": "金沢市は石川県の県庁所在地です。"
+    },
+    {
+     "text": "長野市",
+     "why": "長野市は長野県の県庁所在地です。"
+    },
+    {
+     "text": "岐阜市",
+     "why": "岐阜市は岐阜県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは愛知県です。愛知県は、東海にあり、知多半島と渥美半島が海に突き出ています。県庁所在地は名古屋市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c24",
+   "theme": "t5",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki",
+    "shade": {
+     "JP-24": "hi"
+    },
+    "alt": "近畿地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "津市"
+    },
+    {
+     "text": "大阪市",
+     "why": "大阪市は大阪府の県庁所在地です。"
+    },
+    {
+     "text": "和歌山市",
+     "why": "和歌山市は和歌山県の県庁所在地です。"
+    },
+    {
+     "text": "奈良市",
+     "why": "奈良市は奈良県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは三重県です。三重県は、紀伊半島の東側にあり、伊勢湾に面しています。県庁所在地は津市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c25",
+   "theme": "t5",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki",
+    "shade": {
+     "JP-25": "hi"
+    },
+    "alt": "近畿地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "大津市"
+    },
+    {
+     "text": "和歌山市",
+     "why": "和歌山市は和歌山県の県庁所在地です。"
+    },
+    {
+     "text": "大阪市",
+     "why": "大阪市は大阪府の県庁所在地です。"
+    },
+    {
+     "text": "神戸市",
+     "why": "神戸市は兵庫県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは滋賀県です。滋賀県は、近畿地方の内陸県で、中央に琵琶湖があります。県庁所在地は大津市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c28",
+   "theme": "t5",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "kinki",
+    "shade": {
+     "JP-28": "hi"
+    },
+    "alt": "近畿地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "神戸市"
+    },
+    {
+     "text": "奈良市",
+     "why": "奈良市は奈良県の県庁所在地です。"
+    },
+    {
+     "text": "津市",
+     "why": "津市は三重県の県庁所在地です。"
+    },
+    {
+     "text": "大阪市",
+     "why": "大阪市は大阪府の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは兵庫県です。兵庫県は、近畿地方の西部にあり、日本海と瀬戸内海の両方に面しています。県庁所在地は神戸市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c32",
+   "theme": "t6",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku",
+    "shade": {
+     "JP-32": "hi"
+    },
+    "alt": "中国・四国地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "松江市"
+    },
+    {
+     "text": "鳥取市",
+     "why": "鳥取市は鳥取県の県庁所在地です。"
+    },
+    {
+     "text": "徳島市",
+     "why": "徳島市は徳島県の県庁所在地です。"
+    },
+    {
+     "text": "高松市",
+     "why": "高松市は香川県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは島根県です。島根県は、中国地方の日本海側（山陰）の西側にあり、鳥取県の西にあります。県庁所在地は松江市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c37",
+   "theme": "t6",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku",
+    "shade": {
+     "JP-37": "hi"
+    },
+    "alt": "中国・四国地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "高松市"
+    },
+    {
+     "text": "松山市",
+     "why": "松山市は愛媛県の県庁所在地です。"
+    },
+    {
+     "text": "高知市",
+     "why": "高知市は高知県の県庁所在地です。"
+    },
+    {
+     "text": "徳島市",
+     "why": "徳島市は徳島県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは香川県です。香川県は、四国の北東部にあり、面積が最も小さい都道府県です。県庁所在地は高松市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c38",
+   "theme": "t6",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "chugoku-shikoku",
+    "shade": {
+     "JP-38": "hi"
+    },
+    "alt": "中国・四国地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "松山市"
+    },
+    {
+     "text": "高松市",
+     "why": "高松市は香川県の県庁所在地です。"
+    },
+    {
+     "text": "鳥取市",
+     "why": "鳥取市は鳥取県の県庁所在地です。"
+    },
+    {
+     "text": "山口市",
+     "why": "山口市は山口県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは愛媛県です。愛媛県は、四国の北西部にあり、瀬戸内海に面しています。県庁所在地は松山市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  },
+  {
+   "id": "c47",
+   "theme": "t7",
+   "type": "choice",
+   "difficulty": 2,
+   "prompt": "地図で色のついた都道府県の、県庁所在地はどこですか。",
+   "material": {
+    "kind": "map",
+    "map": "maps/japan.json",
+    "view": "all",
+    "shade": {
+     "JP-47": "hi"
+    },
+    "alt": "九州地方の地図。1つの都道府県に色がついている"
+   },
+   "choices": [
+    {
+     "text": "那覇市"
+    },
+    {
+     "text": "福岡市",
+     "why": "福岡市は福岡県の県庁所在地です。"
+    },
+    {
+     "text": "熊本市",
+     "why": "熊本市は熊本県の県庁所在地です。"
+    },
+    {
+     "text": "長崎市",
+     "why": "長崎市は長崎県の県庁所在地です。"
+    }
+   ],
+   "answer": 0,
+   "explanation": "色のついているのは沖縄県です。沖縄県は、九州の南西の海上にあり、多くの島からなる県です。県庁所在地は那覇市です。都道府県名と県庁所在地名が異なる県は、テストでよく問われます。",
+   "tags": [
+    "都道府県",
+    "県庁所在地"
+   ]
+  }
+ ]
+}

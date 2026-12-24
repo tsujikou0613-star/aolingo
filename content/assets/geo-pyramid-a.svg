@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 282" font-family="sans-serif">
+  <rect width="420" height="282" rx="12" fill="#f8fafc"/>
+  <text x="116" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#1d4ed8">男</text>
+  <text x="304" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#be185d">女</text>
+  <text x="210" y="20" text-anchor="middle" font-size="11" fill="#334155">年齢(歳)</text>
+  <rect x="106" y="212" width="70" height="20" fill="#60a5fa"/>
+  <rect x="244" y="212" width="70" height="20" fill="#f472b6"/>
+  <text x="210" y="226" text-anchor="middle" font-size="11" fill="#334155">0〜9</text>
+  <rect x="96" y="190" width="80" height="20" fill="#60a5fa"/>
+  <rect x="244" y="190" width="80" height="20" fill="#f472b6"/>
+  <text x="210" y="204" text-anchor="middle" font-size="11" fill="#334155">10〜19</text>
+  <rect x="86" y="168" width="90" height="20" fill="#60a5fa"/>
+  <rect x="244" y="168" width="90" height="20" fill="#f472b6"/>
+  <text x="210" y="182" text-anchor="middle" font-size="11" fill="#334155">20〜29</text>
+  <rect x="76" y="146" width="100" height="20" fill="#60a5fa"/>
+  <rect x="244" y="146" width="100" height="20" fill="#f472b6"/>
+  <text x="210" y="160" text-anchor="middle" font-size="11" fill="#334155">30〜39</text>
+  <rect x="56" y="124" width="120" height="20" fill="#60a5fa"/>
+  <rect x="244" y="124" width="120" height="20" fill="#f472b6"/>
+  <text x="210" y="138" text-anchor="middle" font-size="11" fill="#334155">40〜49</text>
+  <rect x="56" y="102" width="120" height="20" fill="#60a5fa"/>
+  <rect x="244" y="102" width="120" height="20" fill="#f472b6"/>
+  <text x="210" y="116" text-anchor="middle" font-size="11" fill="#334155">50〜59</text>
+  <rect x="66" y="80" width="110" height="20" fill="#60a5fa"/>
+  <rect x="244" y="80" width="110" height="20" fill="#f472b6"/>
+  <text x="210" y="94" text-anchor="middle" font-size="11" fill="#334155">60〜69</text>
+  <rect x="86" y="58" width="90" height="20" fill="#60a5fa"/>
+  <rect x="244" y="58" width="100" height="20" fill="#f472b6"/>
+  <text x="210" y="72" text-anchor="middle" font-size="11" fill="#334155">70〜79</text>
+  <rect x="136" y="36" width="40" height="20" fill="#60a5fa"/>
+  <rect x="244" y="36" width="70" height="20" fill="#f472b6"/>
+  <text x="210" y="50" text-anchor="middle" font-size="11" fill="#334155">80以上</text>
+  <path d="M36 234 H176 M244 234 H384" stroke="#334155" stroke-width="1.5"/>
+  <text x="210" y="254" text-anchor="middle" font-size="11" fill="#334155">横はばは、その年齢の人口の割合を表す</text>
+  <text x="210" y="272" text-anchor="middle" font-size="11" fill="#334155">ある国の人口ピラミッド（模式図）</text>
+</svg>

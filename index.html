@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1d6ff2">
+  <meta name="description" content="遊んでいるうちに、勉強が得意になる。ゲーム感覚の学習アプリ Aolingo">
+  <title>Aolingo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="view" class="view">
+    <div class="boot"><div class="boot__logo">A</div><p>Aolingo を起動中…</p></div>
+  </main>
+  <nav id="nav" class="nav" aria-label="メインメニュー" hidden></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Aolingo を使うには JavaScript を有効にしてください。</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
