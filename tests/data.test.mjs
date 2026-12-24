@@ -216,3 +216,24 @@ test('白地図データ: 47都道府県と表示範囲がそろっている', a
     assert.ok(f.at || f.line || (f.source && map.rivers[f.source]), `${id} の位置`);
   }
 });
+
+test('世界地図データ: 主要国・表示範囲・地形の位置がそろっている', async () => {
+  const map = JSON.parse(await readFile(join(ROOT, 'content/maps/world.json'), 'utf8'));
+  const feats = JSON.parse(await readFile(join(ROOT, 'content/maps/world-features.json'), 'utf8')).features;
+  const ids = new Set(map.shapes.map((s) => s.id));
+  for (const id of ['JPN', 'CHN', 'IND', 'USA', 'BRA', 'AUS', 'RUS', 'FRA', 'DEU', 'GBR', 'ZAF', 'EGY', 'ATA']) assert.ok(ids.has(id), id);
+  assert.equal(ids.size, map.shapes.length, '国コードの重複なし');
+  const regions = new Set(map.regions.map((r) => r.id));
+  for (const s of map.shapes) assert.ok(regions.has(s.region), `${s.id} の州`);
+  const [w, h] = map.size;
+  for (const [k, v] of Object.entries(map.views)) {
+    assert.ok(v.box[2] > 0 && v.box[3] > 0 && v.box[0] >= 0 && v.box[0] + v.box[2] <= w + 1 && v.box[1] + v.box[3] <= h + 1, `表示範囲 ${k}`);
+  }
+  // 線は地図の継ぎ目（左はしの経度）をまたがない
+  const side = (lon) => lon < map.proj.lon0;
+  for (const [id, f] of Object.entries(feats)) {
+    assert.ok(f.name && f.kind, id);
+    if (f.line) assert.ok(new Set(f.line.map((p) => side(p[0]))).size === 1, `${id} が地図の継ぎ目をまたいでいる`);
+    else assert.ok(Array.isArray(f.at) && f.at.length === 2, id);
+  }
+});

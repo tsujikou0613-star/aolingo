@@ -33,6 +33,7 @@
                   "title": "時代の特色のとらえ方"
                 }
               ],
+              "pack": "questions/jhs-history-c1s1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 A(1)(2)",
                 "textbooks": [
@@ -52,6 +53,18 @@
               "terms": [
                 "term1"
               ],
+              "summary": "調べるテーマと方法、資料の読み取りとまとめ",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "調べるテーマと方法"
+                },
+                {
+                  "id": "t2",
+                  "title": "資料の読み取りとまとめ"
+                }
+              ],
+              "pack": "questions/jhs-history-c1s2.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 A(1)(2)",
                 "textbooks": [
@@ -95,6 +108,7 @@
                   "title": "宗教のおこりと三大宗教"
                 }
               ],
+              "pack": "questions/jhs-history-c2s1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(1)",
                 "textbooks": [
@@ -129,6 +143,7 @@
                   "title": "大王の時代"
                 }
               ],
+              "pack": "questions/jhs-history-c2s2.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(1)",
                 "textbooks": [
@@ -183,6 +198,7 @@
                   "title": "国風文化"
                 }
               ],
+              "pack": "questions/jhs-history-c2s3.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 B(1)",
                 "textbooks": [
@@ -307,6 +323,26 @@
               "terms": [
                 "term1"
               ],
+              "summary": "六大陸と三大洋、世界のさまざまな国々、緯度と経度ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "六大陸と三大洋"
+                },
+                {
+                  "id": "t2",
+                  "title": "世界のさまざまな国々"
+                },
+                {
+                  "id": "t3",
+                  "title": "緯度と経度"
+                },
+                {
+                  "id": "t4",
+                  "title": "地球儀と世界地図"
+                }
+              ],
+              "pack": "questions/jhs-geo-p1c1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 A(1)",
                 "textbooks": [
@@ -326,6 +362,30 @@
               "terms": [
                 "term1"
               ],
+              "summary": "世界の中での日本の位置、時差でとらえる日本の位置、日本の領域の特色ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "世界の中での日本の位置"
+                },
+                {
+                  "id": "t2",
+                  "title": "時差でとらえる日本の位置"
+                },
+                {
+                  "id": "t3",
+                  "title": "日本の領域の特色"
+                },
+                {
+                  "id": "t4",
+                  "title": "北方領土・竹島と尖閣諸島"
+                },
+                {
+                  "id": "t5",
+                  "title": "都道府県と県庁所在地"
+                }
+              ],
+              "pack": "questions/jhs-geo-p1c2.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 A(1)",
                 "textbooks": [
@@ -345,6 +405,42 @@
               "terms": [
                 "term1"
               ],
+              "summary": "世界のさまざまな気候、暑い地域の暮らし、乾燥した地域の暮らしほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "世界のさまざまな気候"
+                },
+                {
+                  "id": "t2",
+                  "title": "暑い地域の暮らし"
+                },
+                {
+                  "id": "t3",
+                  "title": "乾燥した地域の暮らし"
+                },
+                {
+                  "id": "t4",
+                  "title": "温暖な地域の暮らし"
+                },
+                {
+                  "id": "t5",
+                  "title": "寒い地域の暮らし"
+                },
+                {
+                  "id": "t6",
+                  "title": "高地の暮らし"
+                },
+                {
+                  "id": "t7",
+                  "title": "世界の衣食住"
+                },
+                {
+                  "id": "t8",
+                  "title": "世界の宗教と暮らし"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(1)",
                 "textbooks": [
@@ -364,6 +460,34 @@
               "terms": [
                 "term2"
               ],
+              "summary": "アジア州をながめて、経済成長を急速にとげた中国、最も近い隣国、韓国ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "アジア州をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "経済成長を急速にとげた中国"
+                },
+                {
+                  "id": "t3",
+                  "title": "最も近い隣国、韓国"
+                },
+                {
+                  "id": "t4",
+                  "title": "経済発展を目指す東南アジア"
+                },
+                {
+                  "id": "t5",
+                  "title": "産業発展と人口増加が進む南アジア"
+                },
+                {
+                  "id": "t6",
+                  "title": "資源が豊富な中央アジア・西アジア"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c2s1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
                 "textbooks": [
@@ -383,6 +507,30 @@
               "terms": [
                 "term2"
               ],
+              "summary": "ヨーロッパ州をながめて、ヨーロッパ統合の動き、ヨーロッパの農業とEUの影響ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "ヨーロッパ州をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "ヨーロッパ統合の動き"
+                },
+                {
+                  "id": "t3",
+                  "title": "ヨーロッパの農業とEUの影響"
+                },
+                {
+                  "id": "t4",
+                  "title": "ヨーロッパの工業とEUの影響"
+                },
+                {
+                  "id": "t5",
+                  "title": "EUがかかえる課題とロシア"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c2s2.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
                 "textbooks": [
@@ -402,6 +550,22 @@
               "terms": [
                 "term2"
               ],
+              "summary": "アフリカ州をながめて、アフリカの産業と新たな開発、発展に向けた課題",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "アフリカ州をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "アフリカの産業と新たな開発"
+                },
+                {
+                  "id": "t3",
+                  "title": "発展に向けた課題"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c2s3.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
                 "textbooks": [
@@ -421,6 +585,26 @@
               "terms": [
                 "term2"
               ],
+              "summary": "北アメリカ州をながめて、巨大な農業生産力と移民、巨大な工業生産力ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "北アメリカ州をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "巨大な農業生産力と移民"
+                },
+                {
+                  "id": "t3",
+                  "title": "巨大な工業生産力"
+                },
+                {
+                  "id": "t4",
+                  "title": "新しい産業と生活文化"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c2s4.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
                 "textbooks": [
@@ -441,6 +625,22 @@
                 "term2",
                 "term3"
               ],
+              "summary": "南アメリカ州をながめて、自然環境と共生する生活、開発の進展と環境問題",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "南アメリカ州をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "自然環境と共生する生活"
+                },
+                {
+                  "id": "t3",
+                  "title": "開発の進展と環境問題"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c2s5.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
                 "textbooks": [
@@ -460,6 +660,22 @@
               "terms": [
                 "term3"
               ],
+              "summary": "オセアニア州をながめて、貿易を通じた他地域とのつながり、人々による他地域とのつながり",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "オセアニア州をながめて"
+                },
+                {
+                  "id": "t2",
+                  "title": "貿易を通じた他地域とのつながり"
+                },
+                {
+                  "id": "t3",
+                  "title": "人々による他地域とのつながり"
+                }
+              ],
+              "pack": "questions/jhs-geo-p2c2s6.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 B(2)",
                 "textbooks": [
@@ -1154,6 +1370,18 @@
                 "term2",
                 "term3"
               ],
+              "summary": "地域の課題をとらえる、課題の解決に向けて",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "地域の課題をとらえる"
+                },
+                {
+                  "id": "t2",
+                  "title": "課題の解決に向けて"
+                }
+              ],
+              "pack": "questions/jhs-geo-p3c4.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 地理的分野 C(4)",
                 "textbooks": [
@@ -1261,6 +1489,7 @@
                   "title": "近代文化の形成"
                 }
               ],
+              "pack": "questions/jhs-history-c5s4.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
                 "textbooks": [
@@ -1299,6 +1528,7 @@
                   "title": "アジアの民族運動"
                 }
               ],
+              "pack": "questions/jhs-history-c6s1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
                 "textbooks": [
@@ -1333,6 +1563,7 @@
                   "title": "新しい文化と生活"
                 }
               ],
+              "pack": "questions/jhs-history-c6s2.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
                 "textbooks": [
@@ -1375,6 +1606,7 @@
                   "title": "日中戦争と戦時体制"
                 }
               ],
+              "pack": "questions/jhs-history-c6s3.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
                 "textbooks": [
@@ -1413,6 +1645,7 @@
                   "title": "戦争の終結"
                 }
               ],
+              "pack": "questions/jhs-history-c6s4.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(1)",
                 "textbooks": [
@@ -1443,6 +1676,7 @@
                   "title": "民主化と日本国憲法"
                 }
               ],
+              "pack": "questions/jhs-history-c7s1.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(2)",
                 "textbooks": [
@@ -1485,6 +1719,7 @@
                   "title": "マスメディアと現代の文化"
                 }
               ],
+              "pack": "questions/jhs-history-c7s2.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(2)",
                 "textbooks": [
@@ -1519,6 +1754,7 @@
                   "title": "持続可能な社会の実現に向けて"
                 }
               ],
+              "pack": "questions/jhs-history-c7s3.json",
               "standards": {
                 "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 歴史的分野 C(2)",
                 "textbooks": [
@@ -1539,93 +1775,671 @@
           "icon": "⚖️",
           "units": [
             {
-              "id": "jhs-civics-c1",
-              "title": "現代社会と私たち",
+              "id": "jhs-civics-c1s1",
+              "title": "現代社会の特色と私たち",
               "term": "1〜2学期",
               "terms": [
                 "term1",
                 "term2"
               ],
+              "summary": "持続可能な社会に向けて、グローバル化、少子高齢化ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "持続可能な社会に向けて"
+                },
+                {
+                  "id": "t2",
+                  "title": "グローバル化"
+                },
+                {
+                  "id": "t3",
+                  "title": "少子高齢化"
+                },
+                {
+                  "id": "t4",
+                  "title": "情報化"
+                }
+              ],
+              "pack": "questions/jhs-civics-c1s1.json",
               "standards": {
-                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 A(1)(2)",
                 "textbooks": [
                   {
                     "publisher": "東京書籍",
                     "title": "新編 新しい社会 公民",
-                    "chapter": "第1章"
+                    "chapter": "第1章 現代社会と私たち 1節"
                   }
                 ]
               }
             },
             {
-              "id": "jhs-civics-c2",
-              "title": "個人の尊重と日本国憲法",
+              "id": "jhs-civics-c1s2",
+              "title": "私たちの生活と文化",
+              "term": "1〜2学期",
+              "terms": [
+                "term1",
+                "term2"
+              ],
+              "summary": "生活と文化の役割、伝統文化と新たな文化の創造",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "生活と文化の役割"
+                },
+                {
+                  "id": "t2",
+                  "title": "伝統文化と新たな文化の創造"
+                }
+              ],
+              "pack": "questions/jhs-civics-c1s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 A(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第1章 現代社会と私たち 2節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c1s3",
+              "title": "現代社会の見方や考え方",
+              "term": "1〜2学期",
+              "terms": [
+                "term1",
+                "term2"
+              ],
+              "summary": "社会集団の中で生きる私たち、決まりを作る目的と方法、効率と公正ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "社会集団の中で生きる私たち"
+                },
+                {
+                  "id": "t2",
+                  "title": "決まりを作る目的と方法"
+                },
+                {
+                  "id": "t3",
+                  "title": "効率と公正"
+                },
+                {
+                  "id": "t4",
+                  "title": "決まりの評価と見直し"
+                }
+              ],
+              "pack": "questions/jhs-civics-c1s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 A(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第1章 現代社会と私たち 3節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c2s1",
+              "title": "人権と日本国憲法",
               "term": "2学期",
               "terms": [
                 "term2"
               ],
+              "summary": "人権の歴史と憲法、日本国憲法の基本原理、国民主権と天皇ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "人権の歴史と憲法"
+                },
+                {
+                  "id": "t2",
+                  "title": "日本国憲法の基本原理"
+                },
+                {
+                  "id": "t3",
+                  "title": "国民主権と天皇"
+                },
+                {
+                  "id": "t4",
+                  "title": "平和主義"
+                },
+                {
+                  "id": "t5",
+                  "title": "基本的人権と個人の尊重"
+                }
+              ],
+              "pack": "questions/jhs-civics-c2s1.json",
               "standards": {
-                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 C(1)",
                 "textbooks": [
                   {
                     "publisher": "東京書籍",
                     "title": "新編 新しい社会 公民",
-                    "chapter": "第2章"
+                    "chapter": "第2章 個人の尊重と日本国憲法 1節"
                   }
                 ]
               }
             },
             {
-              "id": "jhs-civics-c3",
-              "title": "現代の民主政治と社会",
+              "id": "jhs-civics-c2s2",
+              "title": "人権と共生社会",
               "term": "2学期",
               "terms": [
                 "term2"
               ],
+              "summary": "平等権、共生社会を目指して、自由権ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "平等権"
+                },
+                {
+                  "id": "t2",
+                  "title": "共生社会を目指して"
+                },
+                {
+                  "id": "t3",
+                  "title": "自由権"
+                },
+                {
+                  "id": "t4",
+                  "title": "社会権"
+                },
+                {
+                  "id": "t5",
+                  "title": "参政権と請求権"
+                },
+                {
+                  "id": "t6",
+                  "title": "公共の福祉と国民の義務"
+                }
+              ],
+              "pack": "questions/jhs-civics-c2s2.json",
               "standards": {
-                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 C(1)",
                 "textbooks": [
                   {
                     "publisher": "東京書籍",
                     "title": "新編 新しい社会 公民",
-                    "chapter": "第3章"
+                    "chapter": "第2章 個人の尊重と日本国憲法 2節"
                   }
                 ]
               }
             },
             {
-              "id": "jhs-civics-c4",
-              "title": "私たちの暮らしと経済",
+              "id": "jhs-civics-c2s3",
+              "title": "これからの人権保障",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "新しい人権、グローバル社会と人権",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "新しい人権"
+                },
+                {
+                  "id": "t2",
+                  "title": "グローバル社会と人権"
+                }
+              ],
+              "pack": "questions/jhs-civics-c2s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 C(1)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第2章 個人の尊重と日本国憲法 3節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c3s1",
+              "title": "現代の民主政治",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "政治と民主主義、選挙の意義と仕組み、政党の役割ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "政治と民主主義"
+                },
+                {
+                  "id": "t2",
+                  "title": "選挙の意義と仕組み"
+                },
+                {
+                  "id": "t3",
+                  "title": "政党の役割"
+                },
+                {
+                  "id": "t4",
+                  "title": "マスメディアと世論"
+                },
+                {
+                  "id": "t5",
+                  "title": "選挙の課題と政治参加"
+                }
+              ],
+              "pack": "questions/jhs-civics-c3s1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第3章 現代の民主政治と社会 1節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c3s2",
+              "title": "国の政治の仕組み",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "国会の地位と仕組み、法律や予算ができるまで、行政の仕組みと内閣ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "国会の地位と仕組み"
+                },
+                {
+                  "id": "t2",
+                  "title": "法律や予算ができるまで"
+                },
+                {
+                  "id": "t3",
+                  "title": "行政の仕組みと内閣"
+                },
+                {
+                  "id": "t4",
+                  "title": "行政の役割と行政改革"
+                },
+                {
+                  "id": "t5",
+                  "title": "裁判所の仕組みと働き"
+                },
+                {
+                  "id": "t6",
+                  "title": "裁判の種類と人権"
+                },
+                {
+                  "id": "t7",
+                  "title": "裁判員制度と司法制度改革"
+                },
+                {
+                  "id": "t8",
+                  "title": "三権の抑制と均衡"
+                }
+              ],
+              "pack": "questions/jhs-civics-c3s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第3章 現代の民主政治と社会 2節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c3s3",
+              "title": "地方自治と私たち",
+              "term": "2学期",
+              "terms": [
+                "term2"
+              ],
+              "summary": "私たちの生活と地方自治、地方自治の仕組み、地方財政の仕組みと課題ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "私たちの生活と地方自治"
+                },
+                {
+                  "id": "t2",
+                  "title": "地方自治の仕組み"
+                },
+                {
+                  "id": "t3",
+                  "title": "地方財政の仕組みと課題"
+                },
+                {
+                  "id": "t4",
+                  "title": "住民参加の拡大"
+                }
+              ],
+              "pack": "questions/jhs-civics-c3s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 C(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第3章 現代の民主政治と社会 3節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c4s1",
+              "title": "消費生活と市場経済",
               "term": "2〜3学期",
               "terms": [
                 "term2",
                 "term3"
               ],
+              "summary": "私たちの消費生活、契約と消費生活、消費者の権利を守るためにほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "私たちの消費生活"
+                },
+                {
+                  "id": "t2",
+                  "title": "契約と消費生活"
+                },
+                {
+                  "id": "t3",
+                  "title": "消費者の権利を守るために"
+                },
+                {
+                  "id": "t4",
+                  "title": "消費生活を支える流通"
+                }
+              ],
+              "pack": "questions/jhs-civics-c4s1.json",
               "standards": {
-                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 B(1)(2)",
                 "textbooks": [
                   {
                     "publisher": "東京書籍",
                     "title": "新編 新しい社会 公民",
-                    "chapter": "第4章"
+                    "chapter": "第4章 私たちの暮らしと経済 1節"
                   }
                 ]
               }
             },
             {
-              "id": "jhs-civics-c5",
-              "title": "地球社会と私たち",
-              "term": "3学期",
+              "id": "jhs-civics-c4s2",
+              "title": "生産と労働",
+              "term": "2〜3学期",
               "terms": [
+                "term2",
                 "term3"
               ],
+              "summary": "生産活動と企業、企業の種類、株式会社の仕組みほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "生産活動と企業"
+                },
+                {
+                  "id": "t2",
+                  "title": "企業の種類"
+                },
+                {
+                  "id": "t3",
+                  "title": "株式会社の仕組み"
+                },
+                {
+                  "id": "t4",
+                  "title": "労働の意義と労働者の権利"
+                },
+                {
+                  "id": "t5",
+                  "title": "労働環境の変化と課題"
+                }
+              ],
+              "pack": "questions/jhs-civics-c4s2.json",
               "standards": {
-                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野",
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 B(1)(2)",
                 "textbooks": [
                   {
                     "publisher": "東京書籍",
                     "title": "新編 新しい社会 公民",
-                    "chapter": "第5章"
+                    "chapter": "第4章 私たちの暮らしと経済 2節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c4s3",
+              "title": "市場経済の仕組みと金融",
+              "term": "2〜3学期",
+              "terms": [
+                "term2",
+                "term3"
+              ],
+              "summary": "市場経済と価格の決まり方、価格の働き、貨幣の役割と金融ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "市場経済と価格の決まり方"
+                },
+                {
+                  "id": "t2",
+                  "title": "価格の働き"
+                },
+                {
+                  "id": "t3",
+                  "title": "貨幣の役割と金融"
+                },
+                {
+                  "id": "t4",
+                  "title": "日本銀行の役割"
+                },
+                {
+                  "id": "t5",
+                  "title": "景気と金融政策"
+                },
+                {
+                  "id": "t6",
+                  "title": "グローバル経済と為替"
+                }
+              ],
+              "pack": "questions/jhs-civics-c4s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 B(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第4章 私たちの暮らしと経済 3節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c4s4",
+              "title": "財政と国民の福祉",
+              "term": "2〜3学期",
+              "terms": [
+                "term2",
+                "term3"
+              ],
+              "summary": "私たちの生活と財政、財政の役割と課題、社会保障の仕組みほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "私たちの生活と財政"
+                },
+                {
+                  "id": "t2",
+                  "title": "財政の役割と課題"
+                },
+                {
+                  "id": "t3",
+                  "title": "社会保障の仕組み"
+                },
+                {
+                  "id": "t4",
+                  "title": "少子高齢化と財政"
+                }
+              ],
+              "pack": "questions/jhs-civics-c4s4.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 B(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第4章 私たちの暮らしと経済 4節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c4s5",
+              "title": "これからの経済と社会",
+              "term": "2〜3学期",
+              "terms": [
+                "term2",
+                "term3"
+              ],
+              "summary": "公害の防止と環境の保全、経済の持続可能性と真の豊かさ",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "公害の防止と環境の保全"
+                },
+                {
+                  "id": "t2",
+                  "title": "経済の持続可能性と真の豊かさ"
+                }
+              ],
+              "pack": "questions/jhs-civics-c4s5.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 B(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第4章 私たちの暮らしと経済 5節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c5s1",
+              "title": "国際社会の仕組み",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "国際社会における国家、領土をめぐる問題、国際連合の仕組みと役割ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "国際社会における国家"
+                },
+                {
+                  "id": "t2",
+                  "title": "領土をめぐる問題"
+                },
+                {
+                  "id": "t3",
+                  "title": "国際連合の仕組みと役割"
+                },
+                {
+                  "id": "t4",
+                  "title": "地域主義の動き"
+                },
+                {
+                  "id": "t5",
+                  "title": "新興国の台頭と経済格差"
+                }
+              ],
+              "pack": "questions/jhs-civics-c5s1.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 D(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第5章 地球社会と私たち 1節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c5s2",
+              "title": "さまざまな国際問題",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "地球環境問題、資源・エネルギー問題、貧困問題ほか",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "地球環境問題"
+                },
+                {
+                  "id": "t2",
+                  "title": "資源・エネルギー問題"
+                },
+                {
+                  "id": "t3",
+                  "title": "貧困問題"
+                },
+                {
+                  "id": "t4",
+                  "title": "新しい戦争と難民"
+                }
+              ],
+              "pack": "questions/jhs-civics-c5s2.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 D(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第5章 地球社会と私たち 2節"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jhs-civics-c5s3",
+              "title": "これからの地球社会と日本",
+              "term": "3学期",
+              "terms": [
+                "term3"
+              ],
+              "summary": "世界と協力する日本、より良い地球社会を目指して",
+              "themes": [
+                {
+                  "id": "t1",
+                  "title": "世界と協力する日本"
+                },
+                {
+                  "id": "t2",
+                  "title": "より良い地球社会を目指して"
+                }
+              ],
+              "pack": "questions/jhs-civics-c5s3.json",
+              "standards": {
+                "courseOfStudy": "中学校学習指導要領（平成29年告示）社会 公民的分野 D(1)(2)",
+                "textbooks": [
+                  {
+                    "publisher": "東京書籍",
+                    "title": "新編 新しい社会 公民",
+                    "chapter": "第5章 地球社会と私たち 3節"
                   }
                 ]
               }

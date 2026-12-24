@@ -33,11 +33,12 @@ async function checkMap(q, dir) {
     if (!(shapeIds.has(k) || (k.startsWith('region:') && regionIds.has(k.slice(7))))) errs.push(`shade の対象「${k}」がありません`);
     if (!['a', 'b', 'c', 'd', 'hi'].includes(v)) errs.push(`shade の色「${v}」は a / b / c / d / hi のどれかです`);
   }
-  if (q.type === 'map-tap' && q.pick === 'shape' && !shapeIds.has(q.answer)) errs.push(`answer の都道府県ID「${q.answer}」がありません`);
+  if (q.type === 'map-tap' && q.pick === 'shape' && !shapeIds.has(q.answer)) errs.push(`answer の都道府県・国のID「${q.answer}」がありません`);
   return errs;
 }
 
-export async function checkContent(root) {
+/** opts.only: この単元だけ調べる（カリキュラムに未登録の問題ファイルも、あるものとして調べる） */
+export async function checkContent(root, opts = {}) {
   const dir = join(root, 'content');
   const errors = [];
   const stats = { units: 0, playableUnits: 0, questions: 0, byType: {}, byTheme: {} };
@@ -59,7 +60,9 @@ export async function checkContent(root) {
   }
   if (!(game.titles || []).some((t) => t.level === 1)) errors.push('レベル1の称号がありません');
 
-  for (const [unitId, { unit }] of index.units) {
+  for (const [unitId, { unit: u0 }] of index.units) {
+    if (opts.only && !opts.only.includes(unitId)) continue;
+    const unit = opts.only && !u0.pack ? { ...u0, pack: `questions/${unitId}.json` } : u0;
     if (!unit.pack) continue;
     stats.playableUnits += 1;
     const packFile = join(dir, unit.pack);

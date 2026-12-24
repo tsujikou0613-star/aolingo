@@ -2,7 +2,7 @@
 import { h } from '../util/dom.js';
 import { STATUS_LABEL } from '../engine/srs.js';
 
-export const APP_VERSION = '0.4.1';
+export const APP_VERSION = '0.5.0';
 
 export function pageHeader(title, sub) {
   return h('header', { class: 'page-head' }, h('h1', null, title), sub && h('p', { class: 'muted' }, sub));

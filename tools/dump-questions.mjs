@@ -2,7 +2,9 @@
 import { readFile } from 'node:fs/promises';
 const mapData = JSON.parse(await readFile(new URL('../content/maps/japan.json', import.meta.url), 'utf8'));
 const feats = JSON.parse(await readFile(new URL('../content/maps/japan-features.json', import.meta.url), 'utf8')).features;
-const prefs = Object.fromEntries(mapData.shapes.map((x) => [x.id, x.name]));
+const world = JSON.parse(await readFile(new URL('../content/maps/world.json', import.meta.url), 'utf8'));
+Object.assign(feats, JSON.parse(await readFile(new URL('../content/maps/world-features.json', import.meta.url), 'utf8')).features);
+const prefs = Object.fromEntries([...mapData.shapes, ...world.shapes].map((x) => [x.id, x.name]));
 for (const id of process.argv.slice(2)) {
   const pack = JSON.parse(await readFile(new URL(`../content/questions/${id}.json`, import.meta.url), 'utf8'));
   console.log(`\n===== ${id} (${pack.questions.length}問)`);

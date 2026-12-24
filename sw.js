@@ -2,7 +2,7 @@
 // 方針は「ネットワーク優先、だめならキャッシュ」。オンラインなら常に最新版が使われる。
 // アプリ本体のファイル構成を変えたら CACHE の番号を上げる。
 // 問題ファイルや図はここに書かなくてよい（アプリが起動時に先読みし、自動でキャッシュされる）。
-const CACHE = 'aolingo-v6';
+const CACHE = 'aolingo-v7';
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',

@@ -5,7 +5,8 @@ import { renderMaterial } from '../js/util/figures.js';
 
 const params = new URLSearchParams(location.search);
 const get = (p) => fetch(`../content/${p}`).then((r) => r.json());
-const map = await get('maps/japan.json');
+const mapPath = params.get('map') === 'world' ? 'maps/world.json' : 'maps/japan.json'; // ?map=world で世界地図
+const map = await get(mapPath);
 const features = (await get(map.features)).features;
 const env = { assetUrl: (p) => `../content/${p}`, getMap: () => ({ map, features }) };
 const root = document.getElementById('demo');
@@ -20,9 +21,11 @@ const kinds = { 地形: ['range', 'river', 'plain'], 海流と都市: ['warm', '
 const only = params.get('view');
 for (const [title, ks] of Object.entries(kinds)) {
   const show = Object.entries(features).filter(([, f]) => ks.includes(f.kind)).map(([id]) => ({ f: id, name: true }));
-  add(`${title}（${only || 'all'}）`, { kind: 'map', map: 'maps/japan.json', view: only || 'all', show }, true);
+  add(`${title}（${only || 'all'}）`, { kind: 'map', map: mapPath, view: only || 'all', show }, true);
 }
-if (!only) {
+if (!only && mapPath !== 'maps/japan.json') {
+  for (const v of Object.keys(map.views).filter((k) => k !== 'all')) add(`表示範囲: ${v}`, { kind: 'map', map: mapPath, view: v });
+} else if (!only) {
   for (const v of Object.keys(map.views).filter((k) => k !== 'all')) add(`表示範囲: ${v}`, { kind: 'map', map: 'maps/japan.json', view: v });
   add('色分けと凡例', { kind: 'map', map: 'maps/japan.json', shade: { 'region:kanto': 'a', 'region:kinki': 'b', 'JP-01': 'c', 'JP-47': 'hi' }, legend: [{ k: 'a', text: '関東' }, { k: 'b', text: '近畿' }] });
   add('記号つき', { kind: 'map', map: 'maps/japan.json', view: 'chubu', show: [{ f: 'hida', label: 'A' }, { f: 'kiso-sanmyaku', label: 'B' }, { f: 'akaishi', label: 'C' }, { f: 'noubi-heiya', label: 'D' }, { f: 'nagoya', label: 'E' }] });

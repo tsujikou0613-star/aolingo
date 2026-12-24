@@ -12,6 +12,15 @@ function s(tag, attrs, ...kids) {
 /** 経度・緯度 → 地図上の座標（沖縄は挿入図の中に置く） */
 export function projector(map) {
   const { proj, inset } = map;
+  if (proj.type === 'miller') {
+    // 世界地図（ミラー図法）。左はしより西の経度は、地図の右側に回す
+    const rad = Math.PI / 180;
+    return ([lon, lat]) => {
+      const la = Math.max(proj.latMin, Math.min(proj.lat1, lat));
+      const y = (1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * la * rad))) / rad;
+      return [((lon < proj.lon0 ? lon + 360 : lon) - proj.lon0) * proj.kx, (proj.yTop - y) * proj.ky];
+    };
+  }
   return ([lon, lat]) => (inset && lat < inset.latMax
     ? [inset.box[0] + (lon - inset.lon0) * inset.kx, inset.box[1] + (inset.lat1 - lat) * inset.ky]
     : [(lon - proj.lon0) * proj.kx, (proj.lat1 - lat) * proj.ky]);
@@ -55,7 +64,7 @@ export function renderMap(map, features, spec, opts = {}) {
     s('path', { d: 'M0,0L10,5L0,10z', class: cls }));
   const svg = s('svg', { class: 'map__svg', viewBox: `${vx} ${vy} ${vw} ${vh}`, role: 'img', 'aria-label': spec.alt || `${view.title}の地図` },
     s('defs', null, arrow('warm', 'map__head--warm'), arrow('cold', 'map__head--cold')),
-    s('rect', { x: vx, y: vy, width: vw, height: vh, class: 'map__sea' }),
+    s('rect', { x: -map.size[0], y: -map.size[1], width: map.size[0] * 3, height: map.size[1] * 3, class: 'map__sea' }),
     map.context && s('path', { d: map.context, class: 'map__context' }));
 
   // 都道府県
@@ -69,7 +78,7 @@ export function renderMap(map, features, spec, opts = {}) {
       p.classList.add('is-pickable');
       p.setAttribute('tabindex', '0');
       p.setAttribute('role', 'button');
-      p.setAttribute('aria-label', '都道府県');
+      p.setAttribute('aria-label', map.shapeLabel || '都道府県');
       const pick = () => opts.onPick && opts.onPick(sh.id);
       p.addEventListener('click', pick);
       p.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
